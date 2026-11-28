@@ -3,6 +3,14 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.2.4
+
+### Neu
+- **„Doch, das ist richtig“ bei „Filme prüfen“:** Hat Jellyfin bzw. Emby einen Film richtig zugeordnet und die App schlägt trotzdem einen anderen vor (etwa wenn der Regisseur vorn im Dateinamen steht), bestätigt man die Zuordnung mit einem Klick. Der Film taucht dann unter „Falsch zugeordnet“ nicht mehr auf – erst wieder, wenn sich seine Zuordnung im Medienserver ändert.
+
+### Behoben
+- Die Detailansicht neben der Tabelle bzw. den Plakaten lässt sich wieder beliebig breit ziehen; bisher war bei 1200 Pixeln Schluss, auf großen Bildschirmen also schon etwa in der Mitte. Wird das Fenster schmaler, schrumpft sie anteilig mit, statt die Liste auf ihre Mindestbreite zu quetschen, und wächst beim Vergrößern bis zur gezogenen Breite zurück.
+
 ## 4.2.3
 
 ### Neu
