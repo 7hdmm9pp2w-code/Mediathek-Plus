@@ -3,6 +3,11 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.2.5
+
+### Behoben
+- Serien bei ARTE zeigen wieder alle Folgen: Lief eine Folge auch auf ARTE (frz.), galt die deutsche oft als Wiederholung und war nur über „alle Fassungen“ zu sehen. Bei „Twin Peaks: The Return“ fehlten so 9 von 18 Folgen – beim Laden der ganzen Staffel auch in den Downloads.
+
 ## 4.2.4
 
 ### Neu
