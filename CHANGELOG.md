@@ -3,6 +3,11 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.2.6
+
+### Behoben
+- ARTE-Serien ohne französische Folgen dazwischen: Gibt es eine Folge auf ARTE und ARTE (frz.), steht nur die deutsche in der Liste, die französische findet sich unter „alle Fassungen“. Läuft eine Folge nur auf ARTE (frz.), bleibt sie sichtbar.
+
 ## 4.2.5
 
 ### Behoben
