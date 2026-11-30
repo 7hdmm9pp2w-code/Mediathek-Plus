@@ -3,6 +3,11 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.2.7
+
+### Behoben
+- Ganze Staffel laden blieb bei „Infos werden eingetragen…“ stehen, vor allem auf dem NAS: Nach dem Laden hängten alle Folgen gleichzeitig den Originalton an bzw. trugen die Infos ein. Jeder dieser Schritte schreibt die ganze Datei neu – die Festplatte war dicht, und auch die übrigen Downloads standen still. Jetzt kommt eine Folge nach der anderen dran, die anderen zeigen „Wartet aufs Fertigstellen…“; der nächste Download läuft trotzdem schon. Beim Eintragen der Infos steht der Fortschritt in Prozent, und „Abbrechen“ wirkt auch in diesem Schritt – der fertig geladene Film bleibt dann, nur ohne eingetragene Infos.
+
 ## 4.2.6
 
 ### Behoben
