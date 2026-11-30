@@ -3,6 +3,15 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.2.8
+
+### Neu
+- „Staffel laden“ überspringt Folgen, die schon in Jellyfin oder Emby liegen. Werden sie anders mitgeladen, etwa über „Alle“, fragt die App wie bei schon geladenen Folgen nach: „Nur neue laden“ oder „Alle laden“.
+
+### Behoben
+- „Alle Filme mit …“ und „Regie: …“ finden jetzt auch Filme bei 3sat und im ZDF, deren Titel Gattung und Herkunft anhängt („Die Blumen von gestern - Spielfilm, Österreich 2017“). Bisher gab es etwa für Adèle Haenel keinen Treffer.
+- „Alle Folgen und Staffeln“ zeigt die Serie oben und aufgeklappt. Bisher stand sie irgendwo zwischen anderen Treffern zum selben Wort, bei „Mix Tape“ etwa zwischen Konzerten und Musiksendungen.
+
 ## 4.2.7
 
 ### Behoben
