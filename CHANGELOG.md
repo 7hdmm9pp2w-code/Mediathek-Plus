@@ -3,6 +3,12 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.3.0
+
+### Neu
+- Downloads sind schneller fertig und schonen die Festplatte: Originalton, Infos, Untertitel und Spurnamen kommen in einem einzigen Durchgang in die Datei. Bisher wurde ein Film danach bis zu viermal komplett neu geschrieben, jetzt meist nur noch einmal. Das merkt man vor allem bei ganzen Staffeln und auf dem NAS.
+- Filme bekommen ihr Plakat als Titelbild in die Datei. Finder, Apple TV, Infuse und VLC zeigen es, auch wenn die Datei woanders hin verschoben wird.
+
 ## 4.2.9
 
 ### Behoben
