@@ -3,6 +3,11 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.2.9
+
+### Behoben
+- Empfohlene Mehrteiler bei ARTE, etwa „Leonardo da Vinci“ oder „Portobello“, erscheinen als Serie mit allen Teilen. Bisher wurde nur Teil 1 gezeigt und geladen, weil die Empfehlung auf dessen Seite verweist.
+
 ## 4.2.8
 
 ### Neu
