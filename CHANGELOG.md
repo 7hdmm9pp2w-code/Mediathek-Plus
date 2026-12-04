@@ -3,11 +3,31 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.4.0
+
+### Neu
+- Die Kritiken von filmdienst.de und den Mediathekperlen sind jetzt direkt unter dem Filmtitel verlinkt, in der App und im Sofa. Empfehlen beide denselben Film, stehen beide Links da. Auf dem Fernseher steht nur die Quelle, weil sich dort keine Webseite öffnen lässt.
+- „Nur Ton“ ist jetzt so laut wie ein Podcast. Die Sender mischen deutlich leiser, auf dem Handy und im Auto war das kaum zu hören. Das gilt für MP3 und M4A.
+- Filmtipps vom filmdienst zeigen jetzt Länge und Sendedatum, und die Vorschau startet sofort. Die App sucht dafür jeden Tipp in der Mediathek-Liste und übernimmt nur einen Eintrag, der auf dieselbe Senderseite zeigt. Der Titel bleibt der vom filmdienst.
+- Live-TV: Wer nach einer Weile die Maus bewegt oder aufs Bild tippt, sieht unten wieder, was gerade läuft und was danach kommt. Die Taste I und die Info-Taste der Fernbedienung zeigen es auch.
+- Hat der Sender die Seite zu einem Film schon entfernt, steht im Menü ⋯ der Details „Seite beim Sender schon entfernt“, statt auf eine Fehlerseite zu führen. Oft lässt sich die Datei dann noch einige Tage laden.
+- Rechtsklick auf einen Download in der Warteschlange: Details, im Ordner zeigen, Adresse kopieren, anhalten, abbrechen, wiederholen, Protokoll und entfernen in einem Menü.
+- Im Menü ⋯ der Details führt „Bei Letterboxd“ zur Filmseite mit Kritiken und Listen.
+
+### Behoben
+- Filmtipps vom filmdienst: Hängt dort der Sender am Titel („Control (One)“), lässt die App ihn jetzt weg. Vorher fehlten Filminfos und Plakat, und der Sender landete im Dateinamen, sodass Jellyfin den Film nicht erkannte. Auch ein Sender, den die App nicht kennt, fällt weg, sobald die Senderseite den Film ohne diese Klammer führt.
+- Mediathekperlen: Empfehlungen, deren Titel ohne Anführungszeichen steht, fehlten bisher („Zwei zu eins“, gerade bei ARTE). Beiträge über den Blog selbst („In eigener Sache“) werden nicht mehr als Film gesucht.
+- NAS: Bei Updates und Neustarts beendet sich Mediathek Plus nach spätestens 3 Sekunden. Bisher wartete es auf offene Browserseiten und die TV-App, bis Docker es nach 10 Sekunden hart beendete.
+- Antwortet ein Server beim Laden von Untertiteln, yt-dlp oder ffmpeg nicht mehr, bricht die App nach einer Weile ab. Bisher konnte ein Download beim Fertigstellen hängen bleiben.
+- Warteschlange: Der Knopf „Einstellungen…“ unten ist weg. Er führte zum selben Ort wie das Zahnrad oben.
+- Linux: Mediathek Plus steht im Startmenü unter „Video“ statt unter „Sonstiges“.
+- Sofa: Beim Schließen des Players lief im Hintergrund noch ein Fehler auf. Zu sehen war davon nichts, jetzt ist er weg.
+
 ## 4.3.0
 
 ### Neu
 - Downloads sind schneller fertig und schonen die Festplatte: Originalton, Infos, Untertitel und Spurnamen kommen in einem einzigen Durchgang in die Datei. Bisher wurde ein Film danach bis zu viermal komplett neu geschrieben, jetzt meist nur noch einmal. Das merkt man vor allem bei ganzen Staffeln und auf dem NAS.
-- Filme bekommen ihr Plakat als Titelbild in die Datei. Finder, Apple TV, Infuse und VLC zeigen es, auch wenn die Datei woanders hin verschoben wird.
+- Filme bekommen ihr Plakat als Titelbild in die Datei. Finder, Infuse und VLC zeigen es, auch wenn die Datei woanders hin verschoben wird.
 
 ## 4.2.9
 
