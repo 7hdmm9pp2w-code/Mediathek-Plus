@@ -74,6 +74,7 @@ Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathe
 - Serien bei ARTE zeigen wieder alle Folgen: Lief eine Folge auch auf ARTE (frz.), galt die deutsche oft als Wiederholung und war nur über „alle Fassungen“ zu sehen. Bei „Twin Peaks: The Return“ fehlten so 9 von 18 Folgen – beim Laden der ganzen Staffel auch in den Downloads.
 
 ## 4.2.4
+
 ### Neu
 - **„Doch, das ist richtig“ bei „Filme prüfen“:** Hat Jellyfin bzw. Emby einen Film richtig zugeordnet und die App schlägt trotzdem einen anderen vor (etwa wenn der Regisseur vorn im Dateinamen steht), bestätigt man die Zuordnung mit einem Klick. Der Film taucht dann unter „Falsch zugeordnet“ nicht mehr auf – erst wieder, wenn sich seine Zuordnung im Medienserver ändert.
 
