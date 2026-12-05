@@ -3,6 +3,13 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.4.1
+
+### Behoben
+- Lange ARD-Serienfolgen bekommen jetzt auch den Originalton, wenn ihn nur die ARD-Mediathek selbst führt, etwa die neuen „Sherlock“-Folgen bei ONE. Bisher fragte die App dort nur bei Spielfilmen nach. „+ Original“ erscheint ein paar Sekunden nach der Suche, beim Laden kommt der Originalton als zweite Tonspur samt Untertiteln mit. Das klappt auch, wenn man die Adresse der Serie oder einer Staffel aus der ARD-Mediathek ins Suchfeld einfügt.
+- Fügt man die Staffelseite einer ARD-Serie ein, hieß die Serie bisher „Staffel 1“ und der Sender „ARDBetaMediathek“, auch in den Dateinamen. Jetzt stehen dort Serie und Sender, etwa „Sherlock – S01E01 – Ein Fall von Pink“ bei ONE.
+- Stehen im Titel einer Folge zwei Leerzeichen hintereinander, fand die App die Originalfassung nicht, etwa bei zwei Folgen von „Agatha Christies Poirot“. Jetzt passt es.
+
 ## 4.4.0
 
 ### Neu
