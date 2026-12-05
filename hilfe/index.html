@@ -58,7 +58,7 @@
   <section>
     <img class="logo" src="../icon.png" alt="">
     <h1 id="oben">Mediathek Plus – Hilfe</h1>
-    <p class="ver">Für Version <span data-version>4.4.1</span></p>
+    <p class="ver">Für Version <span data-version>4.5.0</span></p>
     <p>Das Wichtigste zum Nachschlagen. Fehlt etwas? In der App oben rechts unter „Hilfe“ → „Idee vorschlagen…“ oder „Problem melden…“ Bescheid geben. <a href="https://github.com/7hdmm9pp2w-code/Mediathek-Plus">Mediathek Plus auf GitHub ↗</a></p>
     <div class="ways">
       <a href="#sofa"><b><i>🛋</i>Ich will schauen</b><span>Sofa, Live-TV, Für später</span></a>
@@ -254,6 +254,7 @@
       <li><b>🔔 Suche merken</b> über der Trefferliste verfolgt eine ganze Suche, etwa „Tatort“ oder „Regie: Wim Wenders“. Kommt etwas Neues dazu, steht es in der Merkliste, die App meldet sich und lädt es auf Wunsch selbst.</li>
       <li>Findet die Suche nichts: <b>Benachrichtigen, wenn es kommt</b> – taucht der Film später auf, sagt die App Bescheid.</li>
       <li>Gibt es einen gemerkten Film nur mit eingebrannten Untertiteln, meldet die Merkliste, sobald eine saubere Fassung auftaucht.</li>
+      <li>Mit Jellyfin oder Emby verbunden: Gibt es einen Film von dort in einer Mediathek besser – schärferes Bild, mit Originalton oder mit deutschem Ton –, steht er oben in der Merkliste („⬆ … bei ARD: 1080p statt SD“). <b>⬇ Laden</b> holt die bessere Fassung, <b>✕</b> blendet den Hinweis aus. Ist sie geladen, bleibt der Eintrag mit „✓“ stehen und öffnet mit „Alte Fassung in Jellyfin öffnen“ die alte zum Löschen. Mehr dazu unter <a href="#medienserver">Medienserver</a>.</li>
       <li>Folgen, die schon geladen sind, überspringt die Merkliste; sie stehen aufklappbar unter „N übersprungen“.</li>
       <li>Aufräumen: Einträge mit <kbd>⌫</kbd> bzw. <kbd>Entf</kbd> entfernen; <kbd>⌘Z</kbd> bzw. <kbd>Strg+Z</kbd> holt sie zurück.</li>
     </ul>
@@ -288,6 +289,9 @@
       <li><b>Eigene Ordner für Filme, Serien und Dokus</b> (Einstellungen → Speicherorte &amp; Dateinamen) – passend zu getrennten Bibliotheken. Was Film, Serie oder Doku ist, erkennt die App selbst; in den Details lässt sich das vor dem Laden ändern.</li>
       <li><b>Eigener Ordner für jeden Film</b> (gleicher Bereich): Ordner und Datei heißen gleich, .nfo und Untertitel liegen mit drin.</li>
       <li><b>Jellyfin oder Emby verbinden</b> (Einstellungen → Heimnetz &amp; Medienserver): Adresse und API-Schlüssel eintragen, Benutzer wählen. Die App zeigt dann, was du schon hast und gesehen hast, die Bibliothek enthält auch alles vom Server („▶ In Jellyfin abspielen“), und „Passend zu dir“ lernt aus deinen gesehenen Filmen. Nach jedem Download liest der Server neu ein.</li>
+      <li><b>Was liegt dort, und gibt es das besser?</b> Liegt ein Film schon in Jellyfin oder Emby, steht in den Details, in welcher Fassung: etwa „In Jellyfin: 720p · Deutsch“. Läuft er in der Mediathek besser, steht dort „Besser als in Jellyfin: 1080p statt 720p, mit Originalton“ und darunter „Bessere Fassung laden“. Die Auflösung liest die App aus der Adresse beim Sender. Wo die nichts verrät (etwa bei ARTE), meldet sie besseres Bild nur gegenüber SD-Dateien. Sprachen zählen nur, wenn die Tonspuren in der Datei gekennzeichnet sind. Eine Fassung ohne den Originalton, den die Datei schon hat, gilt nie als besser.</li>
+      <li><b>Bessere Fassungen suchen</b> (gleicher Bereich, an): Einmal am Tag sucht die App alle Filme aus Jellyfin oder Emby in den Mediatheken und meldet Funde in der Merkliste, einmal auch als Mitteilung. Bei großen Sammlungen kommen je Tag 600 Filme dran, der Rest an den folgenden Tagen. Liegt die Merkliste auf dem NAS, sucht das NAS; dort muss der Medienserver dann ebenfalls verbunden sein. Laden legt die bessere Fassung neben die alte Datei. Die alte bleibt, bis du sie löschst.</li>
+      <li><b>Alte Fassung löschen:</b> Nach dem Download steht „Alte Fassung in Jellyfin öffnen“ in der Merkliste, unter dem fertigen Download in der Warteschlange und in den Details. Der Link öffnet den alten Eintrag in Jellyfin oder Emby, gelöscht wird dort (über „⋯“ → Löschen). Vorher fragt die App nach, ob an dem Eintrag nur die alte Datei hängt. Liegen alte und neue Datei im selben Filmordner, führt der Medienserver sie manchmal als einen Film mit zwei Versionen, und „Löschen“ dort nähme beide. Dann gibt es keinen Link, die App nennt nur den Pfad der alten Datei. Löschen geht auch über „Filme prüfen“, das doppelte Dateien findet.</li>
       <li><b>Filme prüfen</b> (gleicher Bereich): findet falsch zugeordnete Filme (mit beiden Plakaten zum Vergleich), doppelte Dateien, Serienfolgen im Filmordner und Extras – und räumt auf Knopfdruck auf. Passt ein Vorschlag nicht, sucht man mit „Anderer Film …“ selbst. Liegt der Medienserver richtig, bestätigt „Doch, das ist richtig“ seine Zuordnung – der Film erscheint dann nicht mehr als falsch zugeordnet, solange sie sich nicht ändert.</li>
     </ul>
     <a class="top" href="#oben">↑ nach oben</a>
@@ -299,7 +303,7 @@
     <ul>
       <li><b>Beim Laden:</b> Einstellungen → Dateieigenschaften → „Senderlogo entfernen“. Einzelne Filme trotzdem mit Logo: Pfeil am Knopf → „Mit Logo laden“. Das Entfernen läuft nach dem Download als eigener Auftrag – immer einer nach dem anderen, der nächste Download startet sofort.</li>
       <li><b>Nachträglich:</b> Bei geladenen Filmen mit Logo heißt der Hauptknopf „Logo entfernen“ – in Warteschlange, Bibliothek und Details.</li>
-      <li><b>Logo-Archiv:</b> in der Bibliothek „Senderlogos entfernen“, dann einen Ordner wählen – die App zeigt alle Filme darin, auch solche, die nicht mit der App geladen wurden.</li>
+      <li><b>Logo-Archiv:</b> in der Bibliothek „Senderlogos entfernen“, dann einen Ordner wählen – die App zeigt alle Filme darin, auch solche, die nicht mit der App geladen wurden. <b>Sortieren</b> geht nach Titel (die Jahreszahl vorne im Dateinamen zählt nicht), nach der Bewertung bei TMDB (Titel und Jahr liest die App aus dem Dateinamen; beim ersten Mal dauert das etwas) oder „zuletzt geladen“ (bei fremden Dateien zählt das Dateidatum). In dieser Reihenfolge arbeitet auch „Alle nachts entfernen“ die Filme ab. Eine Datei behält nach dem Entfernen des Logos ihr altes Datum.</li>
       <li><b>Original behalten:</b> Mit „Beim Logo-Entfernen Original behalten“ kommt der Film als „Name-ohne-logo.mp4“ neben das unveränderte Original.</li>
       <li><b>Nachts:</b> Mit „Erst nachts entfernen (1–6 Uhr)“ sind Downloads sofort da, gerechnet wird erst nachts – auf dem NAS wie am Rechner. Der Rechner muss dafür eingeschaltet und die App geöffnet sein. „Jetzt entfernen“ im Reiter „Logos“ der Warteschlange startet einen wartenden Auftrag sofort.</li>
       <li><b>Dauer:</b> Ein Spielfilm braucht auf einem aktuellen Mac rund 5 Minuten. Die App nutzt den Hardware-Encoder, wenn er sauber arbeitet; sonst dauert es deutlich länger.</li>
