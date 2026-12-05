@@ -3,6 +3,14 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.5.0
+
+### Neu
+- Mit Jellyfin oder Emby verbunden: Die App sucht einmal am Tag alle Filme von dort in den Mediatheken. Läuft einer mit schärferem Bild, mit Originalton oder mit deutschem Ton, steht er oben in der Merkliste, etwa „⬆ The Whale (2022) · bei ARD: 1080p statt SD, mit Originalton“, und die App meldet sich einmal. „⬇ Laden“ holt die bessere Fassung neben die alte Datei, „✕“ blendet den Hinweis aus. Abschalten lässt sich das unter Einstellungen → Heimnetz & Medienserver → „Bessere Fassungen suchen“.
+- Liegt ein Film schon in Jellyfin oder Emby, zeigen die Details, in welcher Fassung: etwa „In Jellyfin: 720p · Deutsch“. Ist die Fassung in der Mediathek besser, steht dort „Besser als in Jellyfin: 1080p statt 720p, mit Originalton“ mit „Bessere Fassung laden“. Eine Fassung ohne den Originalton, den die Datei schon hat, gilt nie als besser.
+- Ist die bessere Fassung geladen, öffnet „Alte Fassung in Jellyfin öffnen“ den alten Eintrag dort zum Löschen. Der Link steht in der Merkliste, unter dem fertigen Download in der Warteschlange und in den Details. Führt Jellyfin alte und neue Datei als einen Film mit zwei Versionen, gibt es keinen Link, weil „Löschen“ dort beide Dateien entfernen würde. Dann nennt die App den Pfad der alten Datei.
+- „Senderlogos entfernen“ lässt sich sortieren: nach Titel (die Jahreszahl vorne im Dateinamen zählt nicht), nach der Bewertung bei TMDB oder zuletzt geladen zuerst. In dieser Reihenfolge arbeitet auch „Alle nachts entfernen“ die Filme ab. Eine Datei behält nach dem Entfernen des Logos ihr altes Datum.
+
 ## 4.4.1
 
 ### Behoben
@@ -66,7 +74,6 @@ Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathe
 - Serien bei ARTE zeigen wieder alle Folgen: Lief eine Folge auch auf ARTE (frz.), galt die deutsche oft als Wiederholung und war nur über „alle Fassungen“ zu sehen. Bei „Twin Peaks: The Return“ fehlten so 9 von 18 Folgen – beim Laden der ganzen Staffel auch in den Downloads.
 
 ## 4.2.4
-
 ### Neu
 - **„Doch, das ist richtig“ bei „Filme prüfen“:** Hat Jellyfin bzw. Emby einen Film richtig zugeordnet und die App schlägt trotzdem einen anderen vor (etwa wenn der Regisseur vorn im Dateinamen steht), bestätigt man die Zuordnung mit einem Klick. Der Film taucht dann unter „Falsch zugeordnet“ nicht mehr auf – erst wieder, wenn sich seine Zuordnung im Medienserver ändert.
 
