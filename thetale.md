@@ -56,7 +56,7 @@ Also wurde die Anleitung ausgepackt und offen hingelegt, und bei den Torwächter
 
 ## Der Tag der Dokus
 
-Am **18. November** schaute der Mensch genauer hin. Ein Film des Tages bot an, „Die Faust im Nacken“ herunterzuladen – dabei lag er längst im Jellyfin. „Becoming Madonna“ stand zweimal in der Liste, einmal bei 3sat, einmal bei ZDFinfo. „Mord im Mittsommer“ ebenso, weil das ZDF die schwedische Fassung nur noch mit drei Buchstaben kennzeichnete: „(swe)“.
+Am **18. November** schaute der Mensch genauer hin. Der Film des Tages bot einen Film zum Herunterladen an, der längst im Jellyfin lag. „Becoming Madonna“ stand zweimal in der Liste, einmal bei 3sat, einmal bei ZDFinfo. „Mord im Mittsommer“ ebenso, weil das ZDF die schwedische Fassung nur noch mit drei Buchstaben kennzeichnete: „(swe)“.
 
 „Was in der Art gäbe es noch zu fixen?“, fragte der Mensch. „Schau mal selbst in der Mediathek.“
 
@@ -102,11 +102,11 @@ Also bekam die leere Startseite der Mediathek eine Zeile „Neu bei: ARD · ZDF 
 
 Am **20. November** kam Post von einem Windows-Tester, eine lange Notiz über die Nextcloud: Der Auswahlrahmen war links abgeschnitten, die kleinen (i) ragten aus ihren Spalten, Esc wurde den Film des Tages nicht los, und das Einstellungsfenster ließ sich nicht verschieben – „schon mehrfach irritierend“. Alles wurde gerichtet.
 
-Am selben Tag seufzte der Mensch über die Serien von ZDFneo, durch die man so lange scrollen musste. Da lernten die Staffeln, sich zuzuklappen: eine Zeile je Staffel, „Folge 1–18“, und auf den Plakaten wurde jede Serie zu einer einzigen Karte. Aus über 1.600 Einträgen bei „Neu bei ZDFneo“ wurden rund 130 Karten (**4.2**). Und der Film des Tages, der „Serpico“ zum Laden anbot, obwohl der längst im Jellyfin lag, lernte zu warten, bis Jellyfin erzählt hatte, was es schon besaß.
+Am selben Tag seufzte der Mensch über die Serien von ZDFneo, durch die man so lange scrollen musste. Da lernten die Staffeln, sich zuzuklappen: eine Zeile je Staffel, „Folge 1–18“, und auf den Plakaten wurde jede Serie zu einer einzigen Karte. Aus über 1.600 Einträgen bei „Neu bei ZDFneo“ wurden rund 130 Karten (**4.2**). Und der Film des Tages, der manchmal einen Film anbot, der längst im Jellyfin lag, lernte zu warten, bis Jellyfin erzählt hatte, was es schon besaß.
 
 Dann fragte der Mensch: „Wie aufwändig ist es, die Zurück-Taste überall zur letzten Ansicht zurückkehren zu lassen?“ Eine gute Stunde nach der 4.2 merkte sich Mediathek Plus die letzten zwanzig Ansichten, wie ein Browser, samt Auswahl, Filtern und Scrollstand (**4.2.1**). „Weil es eine Vervollständigung der Funktion der Maustaste ist“, hatte der Mensch gesagt, und so etwas wartet nicht.
 
-Am Abend fragte der Mensch noch etwas Ungewöhnliches: „Würde es irgendwie Sinn ergeben, wenn die App MCP unterstützen würde?“ Gemeint war, ob man Mediathek Plus eines Tages einfach sagen könnte: „Lade Staffel 2 von This Is Us aufs NAS.“ Der Helfer, selbst ein solcher Assistent, schrieb es auf, unter **5.0**.
+Am Abend fragte der Mensch noch etwas Ungewöhnliches: „Würde es irgendwie Sinn ergeben, wenn die App MCP unterstützen würde?“ Gemeint war, ob man Mediathek Plus eines Tages einfach sagen könnte: „Lade die neue Staffel aufs NAS.“ Der Helfer, selbst ein solcher Assistent, schrieb es auf, unter **5.0**.
 
 ## Die zu lange Liste
 
@@ -122,13 +122,13 @@ Danach wurde es eine Woche lang still. Nur mediathekviewweb war einmal kurz gest
 
 „Könnte die Warteschlange auch Tabs bekommen?“, hatte der Mensch gefragt. „Sie sollte dabei nicht in der Höhe springen.“ Am Morgen des **28. November** bekam sie vier: Aktiv, Fertig, Logos und Probleme, die beiden letzten nur, wenn dort etwas lag. Die Plakate wurden zum Start fast doppelt so groß, weil der Mensch ein Bildschirmfoto schickte: „Zum Start diese Plakatgröße.“ Und der Sofa-Knopf, über den eine Woche lang nachgedacht worden war – links wie früher oder rechts? –, blieb, wo er war: „Der Sofa-Knopf bleibt so, wie er ist“ (**4.2.3**).
 
-Spät am Abend meldete sich ein Tester: Die Detailansicht lasse sich nicht mehr so groß ziehen wie früher. Und „Großpietsch – Land“ und „Gerhard Richter Painting“ tauchten unter „Falsch zugeordnet“ immer wieder auf, obwohl Jellyfin sie richtig kannte. Kurz vor Mitternacht gab es einen Knopf, der „Doch, das ist richtig“ hieß (**4.2.4**).
+Spät am Abend meldete sich ein Tester: Die Detailansicht lasse sich nicht mehr so groß ziehen wie früher. Und manche Filme tauchten unter „Falsch zugeordnet“ immer wieder auf, obwohl Jellyfin sie richtig kannte. Kurz vor Mitternacht gab es einen Knopf, der „Doch, das ist richtig“ hieß (**4.2.4**).
 
 ## Die Nacht von Twin Peaks
 
-Am **29. November** schrieb ein Tester: „Twin Peaks – The Return hat nur 9 von 18 Folgen geladen.“ Die anderen neun waren nicht verloren, nur versteckt. ARTE sendet jede Folge zweimal, auf Deutsch und auf Französisch, und Mediathek Plus hatte die deutsche Folge für eine Wiederholung der französischen gehalten. Mittags lernte es, dass zwei Sprachen keine Wiederholung sind (**4.2.5**). Am Abend standen dafür französische Folgen mitten in der Staffel, und es lernte auch noch, welche Sprache vorgeht (**4.2.6**).
+Am **29. November** kam die Meldung, dass bei „Twin Peaks – The Return“ nur 9 von 18 Folgen in der Liste standen. Die anderen neun waren nicht verloren, nur versteckt. ARTE sendet jede Folge zweimal, auf Deutsch und auf Französisch, und Mediathek Plus hatte die deutsche Folge für eine Wiederholung der französischen gehalten. Mittags lernte es, dass zwei Sprachen keine Wiederholung sind (**4.2.5**). Am Abend standen dafür französische Folgen mitten in der Staffel, und es lernte auch noch, welche Sprache vorgeht (**4.2.6**).
 
-Doch die Nacht war noch nicht vorbei. Der Mensch lud nun die ganze Staffel aufs NAS, und das NAS blieb stehen. Auf dem Bildschirmfoto standen dreizehn Folgen zugleich bei „Infos werden eingetragen…“, das Netz war von 3,5 MB/s auf null gefallen, der Prozessor langweilte sich bei 6 Prozent. Jede Folge wollte ihre ganze Datei neu schreiben, alle gleichzeitig, und die Festplatte im Keller wusste nicht mehr, wem sie zuerst antworten sollte.
+Doch die Nacht war noch nicht vorbei. Wer eine ganze Staffel aufs NAS lud, sah das NAS stehen bleiben: Dreizehn Folgen standen zugleich bei „Infos werden eingetragen…“, das Netz war von 3,5 MB/s auf null gefallen, der Prozessor langweilte sich bei 6 Prozent. Jede Folge wollte ihre ganze Datei neu schreiben, alle gleichzeitig, und die Festplatte im Keller wusste nicht mehr, wem sie zuerst antworten sollte.
 
 Am Morgen des **30. November** hatte Mediathek Plus gelernt, sich anzustellen: eine Folge nach der anderen beim Fertigstellen. Die anderen warten höflich, und der nächste Download läuft derweil schon (**4.2.7**).
 
@@ -144,7 +144,7 @@ Mittags hatte ARTE noch gelernt, dass ein empfohlener „Leonardo da Vinci“ zw
 
 ## Neun schnelle Ideen
 
-Am Abend des 1. Dezember hing ein Update auf dem NAS. Zehn Sekunden wartete Docker, bis es die Geduld verlor, weil irgendwo noch eine Browserseite zuhörte. Am nächsten Tag grummelte der Mensch über den filmdienst, der seinem Tipp „Control“ den Sendernamen angehängt hatte – „Control (One)“ –, sodass Jellyfin den Film nicht mehr erkannte. Doch schon tags darauf sagte der Mensch über dieselben Leute: „Wir verdanken denen viel.“ Seitdem stehen die Kritiken von filmdienst.de und den Mediathekperlen gleich unter dem Filmtitel, nicht mehr versteckt im Menü.
+Am Abend des 1. Dezember hing ein Update auf dem NAS. Zehn Sekunden wartete Docker, bis es die Geduld verlor, weil irgendwo noch eine Browserseite zuhörte. Am nächsten Tag grummelte der Mensch über den filmdienst, der seinem Tipp „Control“ den Sendernamen angehängt hatte – „Control (One)“ –, und mit so einem Anhängsel im Dateinamen erkennt Jellyfin keinen Film. Doch schon tags darauf sagte der Mensch über dieselben Leute: „Wir verdanken denen viel.“ Seitdem stehen die Kritiken von filmdienst.de und den Mediathekperlen gleich unter dem Filmtitel, nicht mehr versteckt im Menü.
 
 Dann fragte der Mensch: „Welche Ideen sind noch offen und schnell zu erledigen?“ Der Helfer zählte neun auf. „1 bis 9“, sagte der Mensch.
 
@@ -160,9 +160,9 @@ Bei „Agatha Christies Poirot“ fehlte außerdem eine Folge, weil im Titel zwe
 
 Die **4.5** hätte die Geschichte der Barrierefreiheit erzählen sollen, so stand es am Ende des ersten Buches. Doch dann kam eine andere Geschichte dazwischen.
 
-Nicht jede Datei im Jellyfin des Menschen war in ihrer besten Fassung, und die Mediatheken zeigten manchen Film gerade schärfer oder mit Originalton. Also lernte Mediathek Plus, einmal am Tag die ganze Sammlung mit den Mediatheken zu vergleichen. „The Whale“ lief bei der ARD in 1080p statt SD und mit Originalton, „Kick It Like Beckham“, „Arlington Road“ und „The Homesman“ ebenfalls im Original.
+Nicht jede Datei in einer Jellyfin-Sammlung ist in ihrer besten Fassung, und die Mediatheken zeigen manchen Film gerade schärfer oder mit Originalton. Also lernte Mediathek Plus, einmal am Tag die ganze Sammlung mit den Mediatheken zu vergleichen und Bescheid zu sagen, etwa: „bei ARD: 1080p statt SD, mit Originalton“.
 
-Für die Probe mit dem echten Jellyfin aber war der Helfer ausgesperrt: Jellyfin bleibt im Heimnetz, und da kommt niemand von außen hinein. Also startete der Mensch die Probe im eigenen Terminal, und 2.334 Einträge wurden durchgesehen. Dabei zeigte sich, dass ein gleicher Titel allein nicht reicht. Ein falscher Fund könnte dazu verleiten, das Original zu löschen. Seitdem müssen Jahr oder TMDB-Nummer stimmen, sonst die Länge auf wenige Minuten.
+Für die Probe mit dem echten Jellyfin aber war der Helfer ausgesperrt: Jellyfin bleibt im Heimnetz, und da kommt niemand von außen hinein. Also startete der Mensch die Probe im eigenen Terminal. Dabei zeigte sich, dass ein gleicher Titel allein nicht reicht. Ein falscher Fund könnte dazu verleiten, das Original zu löschen. Seitdem müssen Jahr oder TMDB-Nummer stimmen, sonst die Länge auf wenige Minuten.
 
 „Danach die schlechtere Fassung in Jellyfin öffnen können zum Löschen wäre nützlich“, sagte der Mensch. Mediathek Plus löscht aber nichts selbst. Es öffnet nur die Tür und lässt den Menschen entscheiden. Mittags am **5. Dezember** zog **4.5** hinaus, mit einem sortierbaren Logo-Archiv im Gepäck.
 
@@ -170,9 +170,9 @@ Und die Barrierefreiheit? Sie steht noch auf der Liste, geduldig, wie es sich f�
 
 ## Der falsche Inception
 
-Am **5. Dezember** schickte ein Windows-Tester ein Protokoll: „GoldenEye“ mit Originalton, 17 Minuten geladen, 8 Minuten zusammengefügt, und dann, ganz am Ende: „Datei nicht gespeichert … os error 32“. Ein anderes Programm hatte die fertige Datei kurz festgehalten, ein Virenscanner vielleicht oder ein Medienserver, und Windows verbot das Umbenennen. Alles wurde verworfen und begann von vorn. Seitdem wartet Mediathek Plus bis zu einer Minute, bis die Datei wieder frei ist.
+Am **5. Dezember** schickte ein Windows-Tester ein Protokoll: ein Spielfilm mit Originalton, 17 Minuten geladen, 8 Minuten zusammengefügt, und dann, ganz am Ende: „Datei nicht gespeichert … os error 32“. Ein anderes Programm hatte die fertige Datei kurz festgehalten, ein Virenscanner vielleicht oder ein Medienserver, und Windows verbot das Umbenennen. Alles wurde verworfen und begann von vorn. Seitdem wartet Mediathek Plus bis zu einer Minute, bis die Datei wieder frei ist.
 
-Am **7. Dezember** schickte der Mensch ein Bildschirmfoto: „Inception · 2010 · ★ 8,4“, mit Plakat und Jellyfin-Marke, ganz wie der Film. Nur unten stand klein: „2 Min.“ „Das sieht aus wie der Film“, sagte der Mensch, „und das ‚2 Min.‘ unten übersieht man schnell.“ Der Clip lag sogar schon auf dem NAS, als Film von zwei Minuten Länge. Der filmdienst hatte zur Fernsehausstrahlung eine ARTE-Seite verlinkt, hinter der nur ein Trailer wohnte.
+Am **7. Dezember** schickte der Mensch ein Bildschirmfoto: „Inception · 2010 · ★ 8,4“, mit Plakat, ganz wie der Film. Nur unten stand klein: „2 Min.“ „Das sieht aus wie der Film“, sagte der Mensch, „und das ‚2 Min.‘ unten übersieht man schnell.“ Wer ihn lud, bekam einen Film von zwei Minuten Länge. Der filmdienst hatte zur Fernsehausstrahlung eine ARTE-Seite verlinkt, hinter der nur ein Trailer wohnte.
 
 Da lernte Mediathek Plus, ARTE selbst zu fragen, ob hinter einer Seite eine Sendung steckt oder bloß ein Ausschnitt, und Trailer tragen nun ein Schild. Den Tipp aber wollte der Mensch nicht verlieren: „Das sollte die App nicht davon abhalten, den Tipp dann zu bringen, wenn der echte Film online ist.“ So wartet der Tipp nun, bis der Film kommt.
 
