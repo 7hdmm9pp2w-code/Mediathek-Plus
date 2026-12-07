@@ -3,6 +3,20 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.5.1
+
+### Neu
+- Mac: Für Macs mit Apple Silicon (M1 und neuer) ist der Download nur noch halb so groß, auch bei Updates. Bisher steckte in jeder Datei auch die Fassung für Intel-Prozessoren. Ältere Macs mit Intel bekommen jetzt eine eigene Datei, `…-macOS-Intel.dmg`. Wer die App schon hat, muss nichts tun: Das nächste Update bringt von selbst die passende Fassung. Das gilt auch, wenn die Intel-Fassung beim Umzug auf einen neuen Mac mitgekommen ist.
+- Trailer sind jetzt als solche gekennzeichnet. ARTE nennt seine Trailer oft nur wie den Film, etwa „Inception“ mit 2 Min. Mit Plakat und Bewertung sah so ein Clip aus wie der Film. Jetzt steht „Trailer“ auf dem Plakat, in der Liste und im Sofa. Die Details sagen „Nur ein Trailer bzw. Ausschnitt – nicht der ganze Film“, der Knopf heißt „Trailer laden“. In der Suche stehen Trailer hinter den Filmen. Als Trailer gilt ein Beitrag, wenn ARTE ihn selbst so führt, wenn derselbe Titel als Film unter den Treffern steht oder wenn der Film in Jellyfin bzw. Emby liegt. Ein Trailer trägt dann auch nicht mehr Plakat und Marke des Films aus Jellyfin.
+- Ohne Internet steht „Keine Internetverbindung“ in der App und auf dem NAS oben, im Sofa unten. Das Banner kommt erst nach 3 Sekunden ohne Netz, damit es bei kurzen Aussetzern nicht aufblitzt, und verschwindet von selbst, sobald das Netz zurück ist.
+- Geben die Sender einen Film nur im eigenen Land heraus, steht im Ausland jetzt „Ländersperre: Der Sender gibt den Film in diesem Land nicht heraus“ in der Warteschlange. Bisher stand dort ein Serverfehler wie „Server antwortet mit 403 Forbidden“. Oben in der App erklärt ein Banner, was hilft: ein VPN mit Server in Deutschland einschalten, dann „Wiederholen“. Das gilt auch für das NAS.
+
+### Behoben
+- Filmtipps vom filmdienst: Verlinkte ein Tipp nur den Trailer zur Ausstrahlung im Fernsehen, lud die App diesen Clip als Film, etwa einen 2‑Min.-Clip als „2010 – Inception.mp4“. Jellyfin führte ihn dann als den Film. Jetzt prüft die App solche Tipps bei ARTE. Steht der Film auf einer anderen Seite, zeigt der Tipp dorthin. Gibt es online nur den Ausschnitt, fehlt der Tipp, bis der Film online steht: Die App sieht alle 6 Stunden neu nach, dann zählt er wieder als neu. Außerdem prüft die App vor dem Laden jedes Filmtipps ohne bekannte Länge, ob online wirklich der Film steht. Wenn nicht, lädt sie nichts und meldet „Online gibt es nur einen Ausschnitt (2 Min.), nicht den ganzen Film“. Wer so einen Clip schon geladen hat: Datei löschen und den Film in der App über ⋯ „Als nicht geladen markieren“, sonst gilt er weiter als vorhanden.
+- Windows: Hielt ein anderes Programm die fertige Datei kurz offen, etwa der Virenscanner, die Explorer-Vorschau oder ein Medienserver wie Jellyfin, schlug der Download ganz am Ende fehl („os error 32“) und musste von vorn beginnen. Bei Filmen mit Originalton war so schon alles geladen und zusammengefügt. Jetzt wartet die App bis zu einer Minute, bis die Datei frei ist, und zeigt in der Warteschlange „Wartet, bis ein anderes Programm die Datei freigibt…“. Bleibt sie gesperrt, kopiert die App sie unter den richtigen Namen. Das gilt auch beim Eintragen von Infos und Untertiteln, beim Nachrüsten des Originaltons und beim Entfernen von Senderlogos.
+- Ohne Netz meldete die Vorschau „Keine abspielbare Vorschau gefunden“ oder „Format oder Kopierschutz“, das Sofa „Vielleicht ist er schon abgelaufen“. Jetzt steht dort „Keine Internetverbindung“. Antwortet der Sender nicht, obwohl der Rechner online ist, etwa im WLAN ohne Internet, heißt es „Keine Verbindung zum Sender“. Auch andere Fehler der Vorschau nennen jetzt den Grund, etwa eine Ländersperre oder ein abgelaufenes Video. Downloads und eingefügte Links erkennen fehlendes Netz jetzt ebenfalls.
+- Videos von einer eingefügten ARTE-Seite stehen jetzt unter „ARTE“ statt „ArteTV“, in der Senderleiste also beim selben Sender.
+
 ## 4.5.0
 
 ### Neu
