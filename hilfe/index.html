@@ -58,7 +58,7 @@
   <section>
     <img class="logo" src="../icon.png" alt="">
     <h1 id="oben">Mediathek Plus – Hilfe</h1>
-    <p class="ver">Für Version <span data-version>4.5.1</span></p>
+    <p class="ver">Für Version <span data-version>4.5.2</span></p>
     <p>Das Wichtigste zum Nachschlagen. Fehlt etwas? In der App oben rechts unter „Hilfe“ → „Idee vorschlagen…“ oder „Problem melden…“ Bescheid geben. <a href="https://github.com/7hdmm9pp2w-code/Mediathek-Plus">Mediathek Plus auf GitHub ↗</a></p>
     <div class="ways">
       <a href="#sofa"><b><i>🛋</i>Ich will schauen</b><span>Sofa, Live-TV, Für später</span></a>
@@ -114,7 +114,7 @@
 
   <section id="sofa">
     <h2><i>🛋</i>Sofa – entdecken und schauen</h2>
-    <p>Eine ruhige Oberfläche zum Schauen, ohne Ordner und Einstellungen. Ganz mit Maus, Pfeiltasten oder Fernbedienung bedienbar; einfach lostippen sucht.</p>
+    <p>Eine ruhige Oberfläche zum Schauen, ohne Ordner und Einstellungen. Ganz mit Maus, Pfeiltasten oder Fernbedienung bedienbar; einfach lostippen sucht. Ein Klick ins leere Suchfeld zeigt die letzten fünf Suchen. Unter Windows stehen Minimieren und Schließen oben rechts, im Vollbild ebenso.</p>
     <h3>Startseite</h3>
     <p>Oben der Film des Tages, darunter Reihen: <b>Weiterschauen</b>, <b>Gespeichert</b>, <b>Passend zu dir</b>, <b>Sehenswert</b>, <b>Neu in den Mediatheken</b>, <b>Läuft bald ab</b>, <b>Serien</b>, <b>Dokus</b>, <b>Kurz &amp; gut</b> (Beiträge von 1 bis 15 Minuten nach Themen), <b>Für Kinder</b> und <b>Meine Liste</b>. Ein Klick auf einen Sender in der Leiste darüber zeigt nur dessen Filme – mit „Tipp bei …“ und dem Live-Programm des Senders.</p>
     <h3>Ein Film</h3>
@@ -233,6 +233,7 @@
       <tr><td><code>mit: Nina Hoss</code></td><td>alle Filme mit dieser Schauspielerin bzw. diesem Schauspieler</td></tr>
     </table>
     <p>Kombinieren geht auch, etwa <code>!zdf #Terra X</code> oder <code>+"Das Boot"</code>.</p>
+    <p><b>Letzte Suchen:</b> Ein Klick ins leere Suchfeld oder <kbd>↓</kbd> zeigt die letzten fünf Suchen, <kbd>↑</kbd>/<kbd>↓</kbd> und <kbd>Enter</kbd> suchen erneut. Das ✕ am Eintrag oder <kbd>Entf</kbd> löscht ihn aus dem Verlauf. Der Verlauf bleibt auf diesem Gerät.</p>
     <p><b>Filter</b> neben dem Suchfeld: Sender, „nur ab 60 Min.“, Genre, Jahre, Bewertung, Fassungen und „In den Treffern suchen“ in einem Fenster. Aktive Filter stehen als Schilder mit ✕ darunter. Blenden Senderauswahl oder „nur ab 60 Min.“ Treffer aus, nennt die Zeile über den Treffern die Zahl – etwa „355 Videos gefunden · 2363 weitere (anderer Sender oder kürzer) · Alle zeigen“. „Alle zeigen“ sucht einmal ohne diese Filter; eingestellt bleiben sie trotzdem.</p>
     <p><b>Genre</b> kommt aus den Filminfos (TMDB, Wikidata). „Doku“, „Konzert“ und „Musik“ erkennt die App zusätzlich an den Angaben der Sender – Thema, Sender und Beschreibung –, so finden sich auch Fernsehdokus, Doku-Reihen und Konzertmitschnitte ohne Filminfo. Dokus über Musiker stehen unter „Doku“ und „Musik“, Mitschnitte und DJ-Sets unter „Konzert“ und „Musik“.</p>
     <p>Ins Suchfeld lässt sich außerdem die <b>Adresse einer Sender-Seite</b> einfügen (z. B. aus der ARD-Mediathek oder die Seite einer ganzen Serie) – die App holt die Videos von dort. Bei einer Serie oder Staffel aus der ARD-Mediathek holt sie Serienname und Sender von der ARD und fragt dort auch nach der Originalfassung. Auch der <b>Link einer geteilten Liste</b> funktioniert im Suchfeld.</p>
@@ -274,7 +275,7 @@
       <li><b>Der kleine Pfeil</b> neben dem Knopf bietet Varianten: nur Deutsch, nur Ton, auf dem NAS laden, mit Senderlogo laden.</li>
       <li><b>Nur Ton</b> (MP3 oder M4A, Einstellungen → Dateieigenschaften) hebt die App gleich auf die Lautstärke von Podcasts an: Die Sender mischen deutlich leiser, auf dem Handy und im Auto war das kaum zu hören.</li>
       <li><b>Ganze Staffel:</b> „⬇ Staffel laden“ in der Zeile der Staffel lädt alle Folgen, die noch fehlen – auch wenn die Staffel zugeklappt ist. Folgen, die schon in Jellyfin oder Emby liegen, lässt es aus. „☆ verfolgen“ daneben setzt die Serie auf die Merkliste: neue Folgen erscheinen dort.</li>
-      <li><b>Mehrere auf einmal:</b> Auswählen und in der Auswahlleiste laden – mit „Ablegen: automatisch / in Filme / Serien / Dokus“.</li>
+      <li><b>Mehrere auf einmal:</b> Mit <kbd>⌘</kbd>/<kbd>Strg</kbd>-Klick auswählen (mit <kbd>⇧</kbd> einen ganzen Bereich), dann „⬇ Alle herunterladen“ – rechts, wo sonst die Details stehen, mit der Liste der ausgewählten Filme. Ist die rechte Spalte zu, steht die Auswahl in der Leiste unter der Liste. Beides mit „Ablegen: automatisch / in Filme / Serien / Dokus“.</li>
       <li><b>Fertigstellen:</b> Nach dem Laden hängt die App den Originalton an und trägt Infos und Untertitel in die Datei ein – immer für einen Film nach dem anderen. Das schreibt die ganze Datei neu – deshalb kommt alles in einem einzigen Durchgang hinein: Originalton, Infos, Untertitel (auch die von ARTE), Spurnamen und bei Filmen das Plakat als Titelbild. Die App lässt dabei vorne Platz für das Inhaltsverzeichnis, damit Player sofort starten, ohne die Datei ein zweites Mal umzuschreiben. Bei einer ganzen Staffel gleichzeitig wäre die Festplatte dicht (auf dem NAS standen dann auch die Downloads). Wer dran ist, zeigt den Fortschritt („Infos werden eingetragen… 42 %“), die anderen „Wartet aufs Fertigstellen…“; der nächste Download läuft derweil schon. „Abbrechen“ geht auch hier: Der Film bleibt, nur ohne eingetragene Infos.</li>
       <li><b>Anhalten und fortsetzen</b> geht bei jedem Download, auch nach einem Neustart. „↻ Fehlgeschlagene wiederholen“ im Reiter „Probleme“ startet Abgebrochenes neu. „Fertige entfernen“ im Reiter „Fertig“ räumt Geladenes und Abgebrochenes weg – Fehlgeschlagene bleiben stehen, damit du sie nicht übersiehst.</li>
       <li><b>Qualität</b> (Einstellungen → Dateieigenschaften): „Beste (HD)“ für den Fernseher, „Standard“ (bis 720p) spart Platz. „H.265 bevorzugen“ lädt bei ARTE etwas kleinere Dateien, die aber nicht jedes Gerät abspielt.</li>
@@ -360,7 +361,7 @@
     <p>Erst „Wiederholen“ versuchen – oft war nur die Verbindung weg. Klappt es wieder nicht: im Reiter „Probleme“ der Warteschlange am Download auf „Melden…“ klicken. Das öffnet ein kurzes Formular, der Fehlerbericht liegt zum Einfügen in der Zwischenablage. „Protokoll“ in der Warteschlange zeigt, was genau passiert ist.</p>
     <p>Unter Windows hält manchmal ein anderes Programm die fertige Datei kurz offen, etwa der Virenscanner, die Explorer-Vorschau oder ein Medienserver wie Jellyfin. Die Warteschlange zeigt dann „Wartet, bis ein anderes Programm die Datei freigibt…“. Die App versucht es bis zu einer Minute lang und kopiert die Datei notfalls unter den richtigen Namen. Steht trotzdem „Ein anderes Programm hält sie offen“ da, das Programm schließen oder kurz warten und dann „Wiederholen“.</p>
     <h3>Updates</h3>
-    <p>Die App sieht regelmäßig selbst nach und lädt neue Versionen im Hintergrund. Sofort nachsehen: Hilfe → „Über Mediathek Plus“ → „Nach Updates suchen“ (Mac: auch im App-Menü). Die Fernseher-App und Sofa im Browser sind immer auf dem neuesten Stand.</p>
+    <p>Die App sieht regelmäßig selbst nach und lädt neue Versionen im Hintergrund. Sofort nachsehen: Hilfe → „Über Mediathek Plus“ → „Nach Updates suchen“ (Mac: auch im App-Menü). Kommt eine weitere Version heraus, während der Hinweis auf die vorige noch steht, lädt die App gleich die neueste. Die Fernseher-App und Sofa im Browser sind immer auf dem neuesten Stand.</p>
     <h3>Datenschutz</h3>
     <p>Kein Konto, kein eigener Server, keine Analyse, keine Werbung – Merkliste, Verlauf und Einstellungen bleiben auf deinem Gerät. <a href="https://github.com/7hdmm9pp2w-code/Mediathek-Plus#datenschutz">Einzelheiten</a></p>
     <h3>Mehr</h3>
