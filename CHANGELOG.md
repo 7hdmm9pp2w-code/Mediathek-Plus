@@ -3,6 +3,11 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.5.3
+
+### Behoben
+- Vollbild im Sofa: Wechselte man aus dem Vollbild in den Pro-Modus, blieb das Fenster im Vollbild. Unter Windows ließ es sich dann zwar verschieben, aber nicht mehr verkleinern, es blieb so groß wie der Bildschirm. Jetzt endet das Vollbild beim Wechsel in den Pro-Modus. Außerdem zeigt der Vollbild-Knopf im Sofa immer den echten Zustand. Bisher bot er nach der Rückkehr ins Sofa wieder „Vollbild“ an, obwohl das Fenster noch im Vollbild war.
+
 ## 4.5.2
 
 ### Neu
