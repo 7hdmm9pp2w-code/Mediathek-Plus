@@ -3,6 +3,17 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.5.2
+
+### Neu
+- Mehrere Filme ausgewählt: Rechts, wo sonst die Details stehen, erscheint jetzt die Auswahl mit einem großen Knopf „⬇ Alle herunterladen“, der Liste der Filme und ihrer Gesamtlänge. Dort stehen auch „Ablegen in“, Merken, Teilen und „Auswahl aufheben“. Bisher stand rechts weiter der zuletzt angeklickte Film, dessen Knopf nur ihn lud. Die Leiste unter der Liste war neben den Details so schmal, dass man sie leicht übersah. Sie erscheint jetzt nur noch, wenn die Details zu sind, und bricht in schmalen Fenstern um, statt Knöpfe abzuschneiden.
+- Suchverlauf: Ein Klick ins leere Suchfeld zeigt die letzten fünf Suchen, im Pro-Modus auch mit ↓. Mit ↑ ↓ und Enter sucht man erneut. Das ✕ am Eintrag, das beim Darüberfahren erscheint, oder die Entf-Taste löscht ihn. Im Sofa ebenso, nur nicht am Fernseher.
+
+### Behoben
+- Windows: Im Sofa ließ sich das Fenster weder schließen noch minimieren. Dazu musste man erst in den Pro-Modus. Jetzt stehen Minimieren, Maximieren und Schließen auch im Sofa oben rechts, im Vollbild Minimieren und Schließen.
+- Filmtipps vom filmdienst: Tipps wie „Miniserie: The Miniaturist“ oder „Miniserie: Time“ lud die App als einzelnen Film. Sie holte nur die erste Folge und benannte die Datei nach dem ganzen Tipp. Jetzt gilt jeder Tipp als Serie, dessen Titel mit „Serie:“, „Miniserie:“, „Dokuserie:“ oder Ähnlichem beginnt: Er zeigt alle Folgen wie bisher die Serientipps.
+- Updates: Stand „Neue Version bereit“ so lange, bis schon die nächste Version erschienen war, spielte die App erst die ältere ein und gleich danach die neuere. Solange der Hinweis stand, sah sie nicht weiter nach. Jetzt prüft sie weiter und tauscht die bereitliegende Version gegen die neueste aus.
+
 ## 4.5.1
 
 ### Neu
