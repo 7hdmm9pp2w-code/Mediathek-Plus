@@ -3,6 +3,11 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.5.4
+
+### Behoben
+- ZDF-Serien über die Seite des Senders: Bei Serien von ZDFneo, ZDFinfo oder ZDF-tivi fehlte die Originalfassung, wenn man die Serienseite oder einen geteilten Link öffnete, etwa bei „Film Club“. Die App zeigte kein „+ Englisch“ und lud nur den deutschen Ton, obwohl der ZDF-Player Deutsch und Englisch anbietet. Die Seite nennt als Sender „ZDF“, die Mediathek-Liste führt die Folgen aber unter „ZDFneo“. Jetzt passt beides zusammen, und der Originalton kommt wie in der Suche als zweite Tonspur mit.
+
 ## 4.5.3
 
 ### Behoben
