@@ -3,6 +3,17 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.6.0
+
+### Neu
+- Filmtipps kommen jetzt als fertige Liste, die zentral für alle ausgelesen wird. Ändern filmdienst.de oder die Mediathekperlen etwas an ihren Seiten, lässt sich das dort beheben, und die Tipps stimmen kurz darauf in jeder App und auf dem NAS, ohne Update. Bisher las jede App die Seiten selbst aus. Das macht sie weiterhin, wenn die Liste nicht erreichbar oder älter als zwei Tage ist. Neue Tipps erscheinen dadurch manchmal bis zu einen Tag später als bisher.
+- NAS: Die Anleitung zeigt jetzt, wie sich Mediathek Plus auf der Synology von selbst aktualisiert, mit einer Zeile im Aufgabenplaner. Das ist freiwillig. Ohne die Aufgabe bleibt alles wie bisher, und du entscheidest, wann das NAS ein Update bekommt.
+
+### Behoben
+- Filmtipps: Manchmal fehlten die letzten 30 Tipps. filmdienst.de schreibt die Adressen seiner Seiten mal groß, mal klein, und die App hielt dann schon die vorletzte Seite für die letzte.
+- Fortsetzungen gelten nicht mehr als derselbe Film. Die App ließ beim Vergleichen jede Zahl am Ende weg, „Lucia und der Weihnachtsmann 2“ war für sie also dasselbe wie der erste Teil. Im Sofa fehlte dann einer von beiden, und lag Teil 1 in Jellyfin, konnte auch Teil 2 als vorhanden gelten.
+- Dateinamen von Serienfolgen: Sprachkürzel des ZDF und angehängte Zusätze der ARD landen nicht mehr im Namen, also „Single Bells – S03E03 – Peggy“ statt „… – Peggy (nld)“ und „… – Herzensdinge“ statt „… – Herzensdinge - Audiodeskription“.
+
 ## 4.5.4
 
 ### Behoben
