@@ -58,7 +58,7 @@
   <section>
     <img class="logo" src="../icon.png" alt="">
     <h1 id="oben">Mediathek Plus – Hilfe</h1>
-    <p class="ver">Für Version <span data-version>4.5.4</span></p>
+    <p class="ver">Für Version <span data-version>4.6.0</span></p>
     <p>Das Wichtigste zum Nachschlagen. Fehlt etwas? In der App oben rechts unter „Hilfe“ → „Idee vorschlagen…“ oder „Problem melden…“ Bescheid geben. <a href="https://github.com/7hdmm9pp2w-code/Mediathek-Plus">Mediathek Plus auf GitHub ↗</a></p>
     <div class="ways">
       <a href="#sofa"><b><i>🛋</i>Ich will schauen</b><span>Sofa, Live-TV, Für später</span></a>
@@ -207,7 +207,7 @@
     <h3 id="aufbau">Aufbau</h3>
     <p>Oben stehen vier Reiter, auch mit <kbd>⌘1</kbd>–<kbd>⌘4</kbd> (Windows/Linux <kbd>Strg+1</kbd>–<kbd>4</kbd>):</p>
     <table>
-      <tr><td>✨ Für dich</td><td>Tipps von filmdienst.de und den Mediathekperlen, dazu „Passend zu dir“ – Vorschläge nach deinen Downloads (auch denen auf dem NAS) und deiner Merkliste, mit Begründung, als Reihe zum Blättern. Was du lädst, verschwindet von selbst; was nicht interessiert, mit ✕ – mit NAS auch dort; „neu dabei“ zeigt zuerst, was seit dem letzten Mal dazukam. Die Kritik dazu öffnet der Link unter dem Filmtitel („Kritik lesen bei filmdienst.de“, „Besprechung bei den Mediathekperlen“). Verlinkt filmdienst.de nur den Trailer zur Ausstrahlung im Fernsehen, sucht die App den Film selbst; steht online nur der Trailer, fehlt der Tipp, bis der Film da ist (die App sieht alle 6 Stunden nach).</td></tr>
+      <tr><td>✨ Für dich</td><td>Tipps von filmdienst.de und den Mediathekperlen, dazu „Passend zu dir“ – Vorschläge nach deinen Downloads (auch denen auf dem NAS) und deiner Merkliste, mit Begründung, als Reihe zum Blättern. Was du lädst, verschwindet von selbst; was nicht interessiert, mit ✕ – mit NAS auch dort; „neu dabei“ zeigt zuerst, was seit dem letzten Mal dazukam. Die Kritik dazu öffnet der Link unter dem Filmtitel („Kritik lesen bei filmdienst.de“, „Besprechung bei den Mediathekperlen“). Verlinkt filmdienst.de nur den Trailer zur Ausstrahlung im Fernsehen, sucht die App den Film selbst; steht online nur der Trailer, fehlt der Tipp, bis der Film da ist. Die Tipps kommen als fertige Liste, die etwa einmal am Tag erneuert wird; ist sie nicht erreichbar, liest die App sie selbst aus.</td></tr>
       <tr><td>🔎 Mediathek</td><td>Suche in allen öffentlich-rechtlichen Mediatheken auf einmal. Ohne Suchbegriff zeigt sie den Film des Tages – einen gut bewerteten Film, den du noch nicht hast; ✕ oder <kbd>Esc</kbd> blendet ihn für heute aus – und schlägt unter „Probier mal:“ jeden Tag andere Suchen vor – Regie und Besetzung aus Filmen, die gerade laufen, dazu Reihen mit aktuellen Folgen; jede findet sicher etwas. Darunter zeigt „Neu bei:“ mit einem Klick alles Neue eines Senders, das Neueste zuerst (weitere Sender hinter „…“). Auch der Sendername in den Details führt dorthin. ✕ am Schild „Neu bei …“ beendet die Ansicht; deine Senderauswahl im Filter bleibt, wie sie ist.</td></tr>
       <tr><td>📚 Bibliothek</td><td>Alles, was du geladen hast: abspielen, im Ordner zeigen, weiterempfehlen. Mit NAS stehen auch dessen Downloads hier. Fehlt eine Datei, ist der Film blass markiert; 🧹 Aufräumen nimmt solche heraus. „Zufall“ gleitet zu einem Film, „Senderlogos entfernen“ öffnet das <a href="#senderlogo">Logo-Archiv</a>.</td></tr>
       <tr><td>★ Merkliste</td><td>Gemerkte Filme, verfolgte Serien und gemerkte Suchen.</td></tr>
@@ -333,6 +333,7 @@
     <ul>
       <li><a href="../nas/">yml-Baukasten</a> – Freigaben eintragen, fertige <code>docker-compose.yml</code> erhalten</li>
       <li><a href="https://github.com/7hdmm9pp2w-code/Mediathek-Plus/blob/main/NAS.md">Anleitung Schritt für Schritt</a></li>
+      <li><a href="https://github.com/7hdmm9pp2w-code/Mediathek-Plus/blob/main/NAS.md#updates-von-selbst-einspielen-freiwillig">Updates von selbst einspielen</a> – freiwillig, mit dem Aufgabenplaner der Synology</li>
     </ul>
     <a class="top" href="#oben">↑ nach oben</a>
   </section>
@@ -361,7 +362,7 @@
     <p>Erst „Wiederholen“ versuchen – oft war nur die Verbindung weg. Klappt es wieder nicht: im Reiter „Probleme“ der Warteschlange am Download auf „Melden…“ klicken. Das öffnet ein kurzes Formular, der Fehlerbericht liegt zum Einfügen in der Zwischenablage. „Protokoll“ in der Warteschlange zeigt, was genau passiert ist.</p>
     <p>Unter Windows hält manchmal ein anderes Programm die fertige Datei kurz offen, etwa der Virenscanner, die Explorer-Vorschau oder ein Medienserver wie Jellyfin. Die Warteschlange zeigt dann „Wartet, bis ein anderes Programm die Datei freigibt…“. Die App versucht es bis zu einer Minute lang und kopiert die Datei notfalls unter den richtigen Namen. Steht trotzdem „Ein anderes Programm hält sie offen“ da, das Programm schließen oder kurz warten und dann „Wiederholen“.</p>
     <h3>Updates</h3>
-    <p>Die App sieht regelmäßig selbst nach und lädt neue Versionen im Hintergrund. Sofort nachsehen: Hilfe → „Über Mediathek Plus“ → „Nach Updates suchen“ (Mac: auch im App-Menü). Kommt eine weitere Version heraus, während der Hinweis auf die vorige noch steht, lädt die App gleich die neueste. Die Fernseher-App und Sofa im Browser sind immer auf dem neuesten Stand.</p>
+    <p>Die App sieht regelmäßig selbst nach und lädt neue Versionen im Hintergrund. Sofort nachsehen: Hilfe → „Über Mediathek Plus“ → „Nach Updates suchen“ (Mac: auch im App-Menü). Kommt eine weitere Version heraus, während der Hinweis auf die vorige noch steht, lädt die App gleich die neueste. Die Fernseher-App und Sofa im Browser sind immer auf dem neuesten Stand. Das NAS wartet, bis du es aktualisierst; auf Wunsch macht es das <a href="https://github.com/7hdmm9pp2w-code/Mediathek-Plus/blob/main/NAS.md#updates-von-selbst-einspielen-freiwillig">von selbst</a>.</p>
     <h3>Datenschutz</h3>
     <p>Kein Konto, kein eigener Server, keine Analyse, keine Werbung – Merkliste, Verlauf und Einstellungen bleiben auf deinem Gerät. <a href="https://github.com/7hdmm9pp2w-code/Mediathek-Plus#datenschutz">Einzelheiten</a></p>
     <h3>Mehr</h3>
