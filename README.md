@@ -51,7 +51,7 @@ Alle Änderungen aller Versionen: [CHANGELOG.md](CHANGELOG.md) · Downloads: [Re
 
 | System | Datei |
 |---|---|
-| Mac | `…-macOS.dmg` – oder `brew tap 7hdmm9pp2w-code/tap && brew trust 7hdmm9pp2w-code/tap && brew install --cask mediathek-extractor` |
+| Mac | `…-macOS.dmg` (Intel-Mac: `…-macOS-Intel.dmg`) – oder `brew tap 7hdmm9pp2w-code/tap && brew trust 7hdmm9pp2w-code/tap && brew install --cask mediathek-extractor` |
 | Windows | `…-Windows-Installer.exe` (ARM: `…-ARM-Installer.exe`), ohne Installation: `…-portabel.zip` |
 | Linux | `…-x86_64.AppImage` oder `…-Linux-Debian-Ubuntu.deb` |
 | Fire TV, Android TV | `MediathekPlus-TV.apk` (Vorschau) – siehe unten |
@@ -85,7 +85,7 @@ Kein Server, kein Konto, keine Analyse, keine Werbung. Mediathek Plus sammelt ke
 
 - **App am Rechner und NAS:** Merkliste, Verlauf, Vorschläge und Einstellungen bleiben auf deinem Rechner bzw. NAS.
 - **Sofa im Browser und auf dem Fernseher** (Fire TV, Android TV, Fernseher-Browser): Meine Liste, Weiterschauen, Lieblingssender, Lautstärke und Einstellungen bleiben im Speicher des Browsers bzw. Fernsehers und werden nicht übertragen. Die Oberfläche und die Daten der Startseite kommen von GitHub Pages.
-- Für Suche, Filminfos, Bilder, Trailer, Videos und Downloads fragt Mediathek Plus direkt bei den unten genannten Diensten und den Sendern an. Diese sehen dabei deine IP-Adresse und den Suchbegriff bzw. Filmtitel; es gelten ihre Datenschutzbestimmungen. Dazu gehören auch GitHub (Updates, yt-dlp und FFmpeg), YouTube (Trailer) und die Programmdaten der ARD (Live-TV). Live-Kacheln laden beim Überfahren eine stumme Vorschau direkt vom Sender. Mit „Filminfos“ aus gehen keine Filmtitel an TMDB, Wikidata und Wikipedia.
+- Für Suche, Filminfos, Bilder, Trailer, Videos und Downloads fragt Mediathek Plus direkt bei den unten genannten Diensten und den Sendern an. Diese sehen dabei deine IP-Adresse und den Suchbegriff bzw. Filmtitel; es gelten ihre Datenschutzbestimmungen. Dazu gehören auch GitHub (Updates, die Liste der Filmtipps, yt-dlp und FFmpeg), YouTube (Trailer) und die Programmdaten der ARD (Live-TV). Live-Kacheln laden beim Überfahren eine stumme Vorschau direkt vom Sender. Mit „Filminfos“ aus gehen keine Filmtitel an TMDB, Wikidata und Wikipedia.
 - **„Problem melden…“** öffnet das öffentliche Formular auf GitHub mit den letzten Zeilen des Protokolls. Benutzernamen in Pfaden und Adressen im Heimnetz sind geschwärzt; bitte vor dem Abschicken durchsehen.
 
 Bitte nur für Inhalte nutzen, die du privat speichern darfst. Kopiergeschützte Inhalte lädt die App nicht. Kein Angebot von ARD, ZDF oder anderen Sendern.
