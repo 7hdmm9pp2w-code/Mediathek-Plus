@@ -115,6 +115,27 @@ Außerhalb der Synology heißen die Pfade anders – `/volume1/…` in Schritt 2
 | Protokoll live | `sudo docker compose logs -f` |
 | Entfernen (Daten bleiben im Ordner) | `sudo docker compose down` |
 
+## Updates von selbst einspielen (freiwillig)
+
+Das NAS aktualisiert sich nicht von allein – so bestimmst du, wann es neu startet. Wer sich den Handgriff sparen will, legt auf der Synology eine Aufgabe an:
+
+1. **Systemsteuerung → Aufgabenplaner → Erstellen → Geplante Aufgabe → Benutzerdefiniertes Skript.**
+2. **Allgemein:** einen Namen vergeben, als Benutzer **root** wählen.
+3. **Zeitplan:** täglich oder wöchentlich, am besten **6:30 Uhr**. Dann sind Filme, die erst ab 22 oder 23 Uhr freigegeben werden, und das nächtliche Entfernen der Senderlogos meist fertig.
+4. **Aufgabeneinstellungen → Benutzerdefiniertes Skript:**
+
+   ```bash
+   cd /volume1/docker/mediathek-plus && /usr/local/bin/docker compose pull -q && /usr/local/bin/docker compose up -d
+   ```
+
+- **Ohne neue Version passiert nichts:** Der Container läuft weiter. Gibt es eine, startet er einmal neu; Merkliste, Verlauf und Einstellungen bleiben.
+- **Was in dem Moment lädt oder wartet**, bricht ab und steht danach als „Unterbrochen“ in der Warteschlange – dort „Wiederholen“. Angehaltenes und Filme, die auf 22 Uhr warten, bleiben erhalten.
+- **Heißt das Projekt im Container Manager anders als der Ordner** (`mediathek-plus`), hinter beiden `compose` den Namen ergänzen: `compose -p <Projektname>`. Sonst meldet Docker, der Name sei schon vergeben.
+- **Testen:** die Aufgabe markieren und „Ausführen“ wählen.
+- **Wieder abschalten:** das Häkchen vor der Aufgabe entfernen.
+
+Andere NAS und Linux-Server: dieselbe Zeile als Cronjob von root, mit dem eigenen Pfad (wo `docker` liegt, zeigt `which docker`).
+
 ## Mit der Desktop-App verbinden
 
 In der App unter **Einstellungen → Heimnetz & Medienserver** Adresse (z. B. `diskstation.local:8080`) und Passwort eingeben. Dann gibt es **„⬇ Auf dem NAS laden“**, und die Warteschlange zeigt die Downloads des NAS. Auf Wunsch liegen Merkliste und gemerkte Suchen auf dem NAS – dann lädt es neue Folgen selbst, rund um die Uhr. Verbundene Geräte lassen sich im Browser unter Einstellungen → Geräte trennen.
@@ -125,7 +146,7 @@ In der App unter **Einstellungen → Heimnetz & Medienserver** Adresse (z. B. `d
 - **Weitere Freigaben:** einen zweiten Block unter `volumes` ergänzen (wieder links und rechts derselbe Pfad) oder die yml im [Baukasten](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/nas/) neu erzeugen, Projekt neu erstellen. In der App dann unter Einstellungen → Ändern… wählen. Fehlt eine Freigabe, zeigt die App oben den passenden Block zum Kopieren.
 - **Hinweis oben in der App „Kein Schreibzugriff“?** Er nennt Benutzer, Gruppen und meist auch gleich die Lösung (z. B. „PGIDS: 101 eintragen“). Sonst in DSM unter Systemsteuerung → Freigegebener Ordner → Berechtigungen deinem Benutzer Schreibrechte geben.
 - **Startet nicht, „bind source path does not exist“:** Ein Pfad in `volumes` stimmt nicht – meist die Groß-/Kleinschreibung.
-- **Update:** Container Manager → Projekt → Aktion → Erstellen. Merkliste und Einstellungen bleiben.
+- **Update:** Container Manager → Projekt → Aktion → Erstellen. Merkliste und Einstellungen bleiben. Auf Wunsch geht es auch [von selbst](#updates-von-selbst-einspielen-freiwillig).
 
 ## Lizenzen
 

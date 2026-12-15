@@ -2,6 +2,11 @@
 # Gehört ins ÖFFENTLICHE Repo Mediathek-Plus nach .github/workflows/ (dort kosten Läufe keine Minuten).
 # Startet das NAS-Image (TMDB-Token steckt schon drin), fragt die Reihen ab und legt sofa.json auf gh-pages.
 # Voraussetzung: Image mit Sofa (ab 3.0) und tools/sofa-export.py im Repo (beim Release kopieren).
+# Ab 4.6 daneben tipps.json: die fertig ausgelesenen Filmtipps, die App und NAS übernehmen.
+#
+# Tipps reparieren ohne Release: korrigiertes Image unter eigenem Namen hochladen (…/mediathek-plus:tipps-1) und
+# im öffentlichen Repo tools/daten-image.txt mit „<aktuelles Release> <Image-Name>“ anlegen, z. B. „v4.6.0 tipps-1“.
+# Die Zeile gilt nur, solange dieses Release das neueste ist – mit dem nächsten nimmt der Lauf wieder latest.
 name: Sofa-Daten
 
 on:
@@ -42,16 +47,32 @@ jobs:
         id: rel
         env:
           GH_TOKEN: ${{ github.token }}
-        run: echo "tag=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName -q .tagName)" >> "$GITHUB_OUTPUT"
+        run: |
+          tag=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName -q .tagName)
+          key=$tag
+          image=$IMAGE
+          # Eigenes Image nur für dieses Release (siehe oben)
+          if [ -f tools/daten-image.txt ]; then
+            # „|| true“: ohne Zeilenende am Schluss meldet read einen Fehler, liest aber richtig
+            read -r release name _ < tools/daten-image.txt || true
+            if [ "$release" = "$tag" ] && [[ "$name" =~ ^[A-Za-z0-9._-]+$ ]]; then
+              key="$tag-$name"
+              image="${IMAGE%:*}:$name"
+            fi
+          fi
+          echo "Image für die Daten: $image"
+          echo "DATA_IMAGE=$image" >> "$GITHUB_ENV"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "key=$key" >> "$GITHUB_OUTPUT"
       - name: Image aus dem Cache
         id: img
         uses: actions/cache/restore@v4
         with:
           path: image.tar.zst
-          key: nas-image-${{ steps.rel.outputs.tag }}
+          key: nas-image-${{ steps.rel.outputs.key }}
       - name: Image laden
         run: |
-          if [ -f image.tar.zst ]; then zstd -dc image.tar.zst | docker load; else docker pull -q "$IMAGE"; fi
+          if [ -f image.tar.zst ]; then zstd -dc image.tar.zst | docker load; else docker pull -q "$DATA_IMAGE"; fi
 
       # Filminfos (Plakate, TMDB) von Lauf zu Lauf behalten – weniger Anfragen, schnellerer Lauf
       - name: Daten aus dem Cache
@@ -65,7 +86,7 @@ jobs:
         id: start
         run: |
           mkdir -p mx-data
-          docker run -d --name mx --network host -v "$PWD/mx-data:/data" -e MX_HOST=127.0.0.1 -e MX_PORT=8080 "$IMAGE"
+          docker run -d --name mx --network host -v "$PWD/mx-data:/data" -e MX_HOST=127.0.0.1 -e MX_PORT=8080 -e MX_TIPPS=selbst "$DATA_IMAGE"
           v=""
           for i in $(seq 1 60); do
             v=$(curl -sf -X POST -H 'Content-Type: application/json' -d '{}' http://127.0.0.1:8080/api/app_info | python3 -c 'import json,sys; print(json.load(sys.stdin)["version"])' 2>/dev/null) && break
@@ -86,6 +107,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add sofa/sofa.json
+          [ ! -f sofa/tipps.json ] || git add sofa/tipps.json
           git diff --cached --quiet && exit 0
           msg="Sofa-Daten $(date -u +%Y-%m-%dT%H:%MZ)"
           if git log -1 --format=%s | grep -q '^Sofa-Daten '; then
@@ -105,13 +127,13 @@ jobs:
       # Image erst sichern, wenn es wirklich zum Release passt (das NAS-Image erscheint kurz nach dem Release)
       - name: Image für den Cache packen
         if: steps.img.outputs.cache-hit != 'true' && format('v{0}', steps.start.outputs.version) == steps.rel.outputs.tag
-        run: docker save "$IMAGE" | zstd -T0 -3 -q -o image.tar.zst
+        run: docker save "$DATA_IMAGE" | zstd -T0 -3 -q -o image.tar.zst
       - name: Image in den Cache
         if: steps.img.outputs.cache-hit != 'true' && format('v{0}', steps.start.outputs.version) == steps.rel.outputs.tag
         uses: actions/cache/save@v4
         with:
           path: image.tar.zst
-          key: nas-image-${{ steps.rel.outputs.tag }}
+          key: nas-image-${{ steps.rel.outputs.key }}
       - name: Daten in den Cache
         uses: actions/cache/save@v4
         with:
@@ -120,9 +142,9 @@ jobs:
       - name: Alte Caches löschen
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ steps.rel.outputs.tag }}
+          KEY: ${{ steps.rel.outputs.key }}
         run: |
           gh cache list -R "$GITHUB_REPOSITORY" --key sofa-data- --sort created_at --order desc --json key -q '.[1:][].key' |
             xargs -r -n1 gh cache delete -R "$GITHUB_REPOSITORY" || true
           gh cache list -R "$GITHUB_REPOSITORY" --key nas-image- --json key -q '.[].key' |
-            { grep -vx "nas-image-$TAG" || true; } | xargs -r -n1 gh cache delete -R "$GITHUB_REPOSITORY" || true
+            { grep -vx "nas-image-$KEY" || true; } | xargs -r -n1 gh cache delete -R "$GITHUB_REPOSITORY" || true

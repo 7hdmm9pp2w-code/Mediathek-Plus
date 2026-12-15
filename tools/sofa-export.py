@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sofa-Web-App (Stufe G): erstellt sofa.json mit den Reihen der Startseite.
+"""Sofa-Web-App (Stufe G): erstellt sofa.json mit den Reihen der Startseite, daneben tipps.json (Filmtipps für App und NAS).
 
 Fragt einen laufenden Mediathek-Plus-Server (NAS-Fassung, z. B. das Docker-Image) über seine
 Web-Schnittstelle ab – dort steckt die ganze Logik (Film-Themen der Sender, filmdienst, TMDB).
@@ -8,6 +8,7 @@ Das TMDB-Token bleibt beim Server, in der Datei stehen nur Plakat-Adressen.
     python3 scripts/sofa-export.py http://127.0.0.1:8080 build-sofa/sofa.json
 """
 import json
+import os
 import re
 import sys
 import time
@@ -57,6 +58,23 @@ def series_key(v):
     if not v.get("episode") and not v.get("series"):
         return ""
     return re.sub(r"[\W_]+", "", (v.get("series") or v.get("topic") or "").lower())
+
+
+def export_tips():
+    """4.6: tipps.json – die fertig ausgelesenen Filmtipps für App und NAS (src-tauri/src/tips.rs).
+
+    Liest der Server sie nicht vollständig aus (filmdienst umgebaut, Feed weg) oder kennt er den Befehl
+    noch nicht, bleibt die letzte gute Datei stehen; nach zwei Tagen lesen die Apps wieder selbst aus."""
+    path = os.path.join(os.path.dirname(OUT) or ".", "tipps.json")
+    try:
+        tips = call("tips_export")
+    except Exception as e:
+        detail = " ".join((e.read().decode(errors="replace") if hasattr(e, "read") else str(e)).split())[:200]
+        print(f"::warning::tipps.json nicht erneuert: {detail}", file=sys.stderr)
+        return
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(tips, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"{path}: {len(tips['films'])} Tipps, {len(tips['hidden'])} ausgeblendet", file=sys.stderr)
 
 
 def main():
@@ -120,6 +138,7 @@ def main():
     data = {"generated": int(time.time()), "stage": stage, "shelves": shelves, "infos": infos, "art": art, "trailers": trailers, "names": names}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+    export_tips()
     print(f"{OUT}: {sum(len(s) for s in shelves.values())} Einträge, {len(infos)} Filminfos, {len(art)} Bilder, "
           f"{sum(1 for t in trailers.values() if t)} Trailer – {time.time() - started:.0f} s", file=sys.stderr)
 
