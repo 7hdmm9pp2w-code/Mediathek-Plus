@@ -3,6 +3,25 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.7.0
+
+### Neu
+- Vorhandene Filme in der Bibliothek, auch ohne Medienserver: Unter Einstellungen → Speicherorte & Dateinamen → „Vorhandene Filme“ lassen sich Ordner hinzufügen, auf dem NAS die eingebundenen Freigaben. Filme und Serienfolgen daraus stehen mit Plakat in der Bibliothek und gelten bei der Suche als vorhanden. Die App erkennt sie am Dateinamen, etwa „Titel (Jahr)“ oder „Serie – S02E04 – Titel“, auch wenn der Film dort anders heißt als in der Mediathek („The Name of the Rose“ und „Der Name der Rose“). Eigene Downloads findet sie wieder, wenn sie in einen dieser Ordner verschoben oder umbenannt wurden. Sie liest die Dateien nur und ändert nichts.
+- Letterboxd-Watchlist: In der Merkliste lässt sich die Export-Datei von Letterboxd einlesen. Die App sieht einmal am Tag nach, welche dieser Filme in einer Mediathek laufen, zeigt sie in der Merkliste und meldet sich bei neuen. Was du schon hast, lässt sie aus.
+- „Besser als in Jellyfin“ steht jetzt schon in der Trefferliste: „⬆ besser“ am Film, an der Folge und an der zugeklappten Staffel. Die tägliche Suche achtet auch auf Serienfolgen. In der Merkliste steht dann je Staffel ein Hinweis, etwa „⬆ Mord im Mittsommer – Staffel 9 (6 Folgen)“, mit einem Knopf für alle Folgen. Das gilt ebenso für Emby.
+- „Passend zu dir“ schlägt jetzt auch Serien vor, in einer eigenen Reihe. Grundlage sind geladene, verfolgte und gesehene Serien. Mit 👍 an einer Karte oder unter ⋯ in den Details erscheint Ähnliches öfter. „Dein Profil“ zeigt, woraus die Vorschläge entstehen: Genres, Regie, Besetzung, Länder und Jahrzehnte. Dort lässt es sich auch zurücksetzen. Mit NAS gilt das auf beiden Geräten.
+- NAS: Filme in der Bibliothek lassen sich direkt im Browser abspielen.
+- Sender im Filterfenster: Alle Sender stehen jetzt als Knöpfe da, ein Klick wirkt sofort. Bisher gab es eine ausklappbare Liste mit „Übernehmen“ und darunter noch einmal Sender als Filter.
+- Merkliste: Eine Suche lässt sich dort direkt merken, ohne Umweg über die Mediathek.
+- „Hilfe“ oben rechts öffnet sofort das Fenster mit Hilfe, „Problem melden“ und „Idee vorschlagen“ als großen Knöpfen. Das Menü dazwischen entfällt.
+- Teilen: Gibt es einen Film auch oder nur im Original, steht das im geteilten Text.
+
+### Behoben
+- Deutsche Filme von ARTE galten oft als „Deutsch + Original“, etwa „Die verlorene Ehre der Katharina Blum“. Als Original lud die App dann die französische Synchronfassung oder die deutsche Spur ein zweites Mal. ARTE kennzeichnet, welche Tonspur das Original ist, und danach richtet sich die App jetzt. Auch die Sprache der Tonspuren steht nun in der Datei.
+- Deutsche Krimis und andere Filme der ARD galten als „+ Original“, obwohl die zweite Fassung die Hörfassung mit Bildbeschreibung ist. Das betraf gut 500 Filme. Wer so einen Film mit Originalton geladen hat, hat als zweite Tonspur die Hörfassung. Die erste Spur ist in Ordnung.
+- Senderlogo: Wechselt in einem Film das Bildformat, etwa bei Dokus mit altem 4:3-Material, blieb das Logo in den schwarzen Balken als Fleck stehen. Jetzt behandelt die App Szenen mit und ohne Balken getrennt.
+- Filminfos, Bildadressen und Beschreibungen, die 90 Tage niemand gebraucht hat, löscht die App jetzt. Bisher wuchsen diese Dateien immer weiter.
+
 ## 4.6.0
 
 ### Neu
