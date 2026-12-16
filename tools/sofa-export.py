@@ -38,6 +38,33 @@ def call(cmd, args=None, timeout=300):
         return json.loads(res.read())
 
 
+def reason(e):
+    """Fehlertext in einer Zeile; bei einer Fehlerantwort des Servers dessen Meldung"""
+    return " ".join((e.read().decode(errors="replace") if hasattr(e, "read") else str(e)).split())[:200]
+
+
+def fetch_picks():
+    """Filmtipps vom Server. filmdienst.de ist manchmal kurz nicht erreichbar (16.12.2026): drei Versuche.
+    None, wenn es dabei bleibt."""
+    for pause in (20, 40, None):
+        try:
+            return call("filmdienst_list")
+        except OSError as e:  # auch HTTPError, URLError und Zeitüberschreitung
+            print(f"Filmtipps nicht geladen: {reason(e)}", file=sys.stderr)
+            if pause:
+                time.sleep(pause)
+    return None
+
+
+def last_export():
+    """Die zuletzt veröffentlichte sofa.json, leer beim ersten Mal"""
+    try:
+        with open(OUT, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
 def slim(v):
     out = {k: v[k] for k in KEEP if k in v and v[k] not in ("", None)}
     # Pflichtfelder der Oberfläche
@@ -69,8 +96,7 @@ def export_tips():
     try:
         tips = call("tips_export")
     except Exception as e:
-        detail = " ".join((e.read().decode(errors="replace") if hasattr(e, "read") else str(e)).split())[:200]
-        print(f"::warning::tipps.json nicht erneuert: {detail}", file=sys.stderr)
+        print(f"::warning::tipps.json nicht erneuert: {reason(e)}", file=sys.stderr)
         return
     with open(path, "w", encoding="utf-8") as f:
         json.dump(tips, f, ensure_ascii=False, separators=(",", ":"))
@@ -79,15 +105,33 @@ def export_tips():
 
 def main():
     started = time.time()
+    last = last_export()
+    # Zuerst die Filmtipps: Auch „expiring“ kommt aus ihnen, der Server behält sie danach im Speicher. Gibt es
+    # sie gerade nicht, bleiben beide Reihen aus der letzten Datei stehen (ohne inzwischen Abgelaufenes).
+    tips = fetch_picks()
+    kept = {}
+    if tips is None:
+        old = last.get("shelves") or {}
+        if not old.get("picks"):
+            sys.exit("Keine Filmtipps, und in der letzten Datei stehen auch keine")
+        kept = {k: [v for v in old.get(k) or [] if not 0 < v["availableUntil"] < started] for k in ("picks", "expiring")}
+        print("::warning::Filmtipps nicht erneuert, die aus der letzten Datei bleiben stehen", file=sys.stderr)
     shelves = {}
     for kind, limit in LIMITS.items():
+        if kind in kept:
+            shelves[kind] = kept[kind]
+            print(f"{kind}: {len(shelves[kind])} (letzte Datei)", file=sys.stderr)
+            continue
         shelves[kind] = [slim(v) for v in call("sofa_shelf", {"kind": kind, "channel": None})[:limit]]
         print(f"{kind}: {len(shelves[kind])}", file=sys.stderr)
     for words in SHORT:
         shelves[f"short:{words}"] = [slim(v) for v in call("sofa_shelf", {"kind": f"short:{words}", "channel": None})[:40]]
     print(f"Kurz & gut: {sum(len(shelves[f'short:{w}']) for w in SHORT)}", file=sys.stderr)
-    picks = [v for v in call("filmdienst_list") if not (v.get("media") or {}).get("played")]
-    shelves["picks"] = [slim(v) for v in picks]
+    if tips is None:
+        shelves["picks"] = kept["picks"]
+    else:
+        shelves["picks"] = [slim(v) for v in tips if not (v.get("media") or {}).get("played")]
+    print(f"picks: {len(shelves['picks'])}", file=sys.stderr)
     stage = call("film_of_the_day")
     if stage:
         stage = [slim(stage[0]), stage[1]]
@@ -120,12 +164,7 @@ def main():
 
     # 4.0.2: Bilder je Serie, von Lauf zu Lauf gesammelt – „Weiterschauen“ und „Nächste Folge“ finden so auch
     # dann ein Bild, wenn die Serie längst nicht mehr in den Reihen steht (Schlüssel wie seriesKey in web.ts)
-    names = {}
-    try:
-        with open(OUT, encoding="utf-8") as f:
-            names = json.load(f).get("names") or {}
-    except Exception:
-        pass
+    names = last.get("names") or {}
     for k in ("series", "kids", "docs"):
         for v in shelves[k]:
             key = series_key(v)
