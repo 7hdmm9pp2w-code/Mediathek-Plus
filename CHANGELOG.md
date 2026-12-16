@@ -3,6 +3,19 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.7.5
+
+### Neu
+- Die Merkliste ist sofort da. Filme, Serien und Suchen stehen gleich beim Öffnen in der Liste. Was noch geprüft wird, ist grau und zeigt den letzten Stand. Kommt die Antwort, wird die Zeile normal, oben steht „Prüfe … 3 von 12“. Bisher fragte die App erst alles nacheinander ab und zeigte so lange nichts. Jetzt laufen vier Abfragen gleichzeitig. Das gilt auch für die Merkliste auf dem NAS.
+- Letterboxd-Watchlist: Ein Klick auf einen Film öffnet seine Details direkt in der Merkliste. Bisher startete er eine Suche nach dem Titel in der Mediathek, und bei „Persona“ kamen dabei über 2000 Treffer heraus. Die Liste lässt sich jetzt auch einklappen.
+- Jedes Plakat trägt unten links den Sender. Bisher hatten ihn nur Karten ohne Filmplakat.
+
+### Behoben
+- Merkliste: Suchen ohne Treffer fragte die App bei jedem Öffnen und jeder Änderung neu ab, auch wenn man nur eine andere Suche entfernte. Mit vielen Suchen nach Filmen, die noch nicht laufen, dauerte das jedes Mal. Jetzt gilt auch „nichts gefunden“ eine Viertelstunde lang.
+- Merkliste: Antwortete die Mediathek nicht, stand dort „nichts Neues“. Jetzt steht „keine Antwort“ an der Zeile, und „Jetzt prüfen“ fragt noch einmal.
+- Letterboxd-Watchlist: Aufzeichnungen aus dem Theater gelten nicht mehr als der Film. 3sat zeigt „Persona“ als Bühnenstück, fast genau so lang wie der Film von Ingmar Bergman.
+- Serientipps in „Für dich“ und Serienkarten in der Mediathek zeigen das Plakat der Serie. Bisher stand dort oft nur ein Bild des Senders, etwa bei „The Rookie“. Gibt es mehrere Serien mit demselben Namen und ist nicht klar, welche gemeint ist, bleibt das Senderbild.
+
 ## 4.7.0
 
 ### Neu
