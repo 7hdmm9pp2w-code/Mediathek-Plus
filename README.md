@@ -26,11 +26,11 @@ https://github.com/user-attachments/assets/41bdba22-896c-4b49-95d5-16667be9fd43
 |---|---|
 | 📺&nbsp;**Live-TV** | Alle öffentlich-rechtlichen Sender live, zappen wie am Fernseher: ↑/↓, Senderliste, Lieblingssender und „Jetzt läuft“ – per Fernbedienung, Mausrad oder Wischen. Startet sofort, schaltet flott um |
 | 🛋&nbsp;**Sofa** | Einfach schauen: Filme, Serien, Dokus und Live-TV aller Sender direkt abspielen – mit Weiterschauen, nächster Folge, Originalton und Untertiteln, „Für später“ speichern und ganz mit Pfeiltasten bedienbar. Auch ohne Installation [im Browser](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/sofa/) |
-| ✨&nbsp;**Für dich** | Jeden Tag ein Film des Tages und Vorschläge nach deinem Geschmack – mit Begründung („Regie wie bei …“), berechnet auf deinem Rechner; lernt auf Wunsch aus dem, was du in Jellyfin gesehen hast |
+| ✨&nbsp;**Für dich** | Jeden Tag ein Film des Tages und Vorschläge nach deinem Geschmack – mit Begründung („Regie wie bei …“), berechnet auf deinem Rechner; lernt auf Wunsch aus dem, was du in Jellyfin gesehen hast, und mit 👍 |
 | 🔎&nbsp;**Suchen** | Alle öffentlich-rechtlichen Mediatheken auf einmal – mit Plakat, Bewertung, Genre, Regie und Besetzung |
-| ★&nbsp;**Merkliste** | Filme, Serien und ganze Suchen verfolgen. Taucht etwas auf, meldet sich die App und lädt es auf Wunsch selbst |
+| ★&nbsp;**Merkliste** | Filme, Serien und ganze Suchen verfolgen. Taucht etwas auf, meldet sich die App und lädt es auf Wunsch selbst. Auch mit deiner Watchlist von Letterboxd |
 | ⬇&nbsp;**Laden** | Deutsch und Original in einer Datei, Untertitel als Spur, fertig benannt für Plex, Jellyfin und Kodi – Filme, Serien und Dokus auf Wunsch in eigene Ordner; Senderlogo auf Wunsch entfernt |
-| 📚&nbsp;**Bibliothek** | Alles Geladene an einem Ort – abspielen, im Ordner zeigen, weiterempfehlen. Mit Jellyfin oder Emby verbunden: auch alles von dort, mit „▶ In Jellyfin abspielen“ |
+| 📚&nbsp;**Bibliothek** | Alles Geladene und deine vorhandenen Filme an einem Ort – abspielen, im Ordner zeigen, weiterempfehlen. Mit Jellyfin oder Emby verbunden: auch alles von dort, mit „▶ In Jellyfin abspielen“ |
 | 📤&nbsp;**Teilen** | Filmtipps als Liste mit einem einzigen Link – wer die App hat, übernimmt alle mit einem Klick |
 | 🖥&nbsp;**Fernseher** | Läuft im Sofa-Modus auf Fire TV und Android TV als eigene App – bedient mit der Fernbedienung, mit Live-TV, Senderliste und Filmtipps per QR-Code aufs Handy. Andere Fernseher über ihren Browser – [Installation](#auf-dem-fernseher) |
 | 🗄&nbsp;**NAS** | Läuft auch als Docker-Container auf Synology & Co.; die Desktop-App schickt Downloads dorthin, das NAS lädt rund um die Uhr, Einstellungen gelten auf beiden gleich – einrichten mit dem [yml-Baukasten](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/nas/), [Anleitung](NAS.md) |
@@ -77,7 +77,7 @@ Bedienung: ↑/↓ zappt (bzw. P+/P−), OK öffnet die Senderliste, ≡ merkt d
 
 Erst nachschlagen? Die [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/) erklärt die häufigsten Fragen – von „Download schlägt fehl“ bis „Nicht mehr verfügbar“.
 
-[Issues → New issue](../../issues/new/choose): **Fehler melden** oder **Idee vorschlagen** (kostenloses GitHub-Konto nötig, Meldungen sind öffentlich). Oder direkt in der App: Hilfe → Problem melden…
+[Issues → New issue](../../issues/new/choose): **Fehler melden** oder **Idee vorschlagen** (kostenloses GitHub-Konto nötig, Meldungen sind öffentlich). Oder direkt in der App: oben rechts „Hilfe“ → „Problem melden“.
 
 ## Datenschutz
 
@@ -85,7 +85,7 @@ Kein Server, kein Konto, keine Analyse, keine Werbung. Mediathek Plus sammelt ke
 
 - **App am Rechner und NAS:** Merkliste, Verlauf, Vorschläge und Einstellungen bleiben auf deinem Rechner bzw. NAS.
 - **Sofa im Browser und auf dem Fernseher** (Fire TV, Android TV, Fernseher-Browser): Meine Liste, Weiterschauen, Lieblingssender, Lautstärke und Einstellungen bleiben im Speicher des Browsers bzw. Fernsehers und werden nicht übertragen. Die Oberfläche und die Daten der Startseite kommen von GitHub Pages.
-- Für Suche, Filminfos, Bilder, Trailer, Videos und Downloads fragt Mediathek Plus direkt bei den unten genannten Diensten und den Sendern an. Diese sehen dabei deine IP-Adresse und den Suchbegriff bzw. Filmtitel; es gelten ihre Datenschutzbestimmungen. Dazu gehören auch GitHub (Updates, die Liste der Filmtipps, yt-dlp und FFmpeg), YouTube (Trailer) und die Programmdaten der ARD (Live-TV). Live-Kacheln laden beim Überfahren eine stumme Vorschau direkt vom Sender. Mit „Filminfos“ aus gehen keine Filmtitel an TMDB, Wikidata und Wikipedia.
+- Für Suche, Filminfos, Bilder, Trailer, Videos und Downloads fragt Mediathek Plus direkt bei den unten genannten Diensten und den Sendern an. Diese sehen dabei deine IP-Adresse und den Suchbegriff bzw. Filmtitel; es gelten ihre Datenschutzbestimmungen. Dazu gehören auch GitHub (Updates, die Liste der Filmtipps, yt-dlp und FFmpeg), YouTube (Trailer) und die Programmdaten der ARD (Live-TV). Live-Kacheln laden beim Überfahren eine stumme Vorschau direkt vom Sender. Mit „Filminfos“ aus gehen keine Filmtitel an TMDB, Wikidata und Wikipedia. Das gilt auch für Filme aus deinen eigenen Ordnern und aus einer eingelesenen Letterboxd-Watchlist: Davon gehen nur die Titel an diese Dienste und an die Mediathek-Suche. Letterboxd selbst fragt die App nie an.
 - **„Problem melden…“** öffnet das öffentliche Formular auf GitHub mit den letzten Zeilen des Protokolls. Benutzernamen in Pfaden und Adressen im Heimnetz sind geschwärzt; bitte vor dem Abschicken durchsehen.
 
 Bitte nur für Inhalte nutzen, die du privat speichern darfst. Kopiergeschützte Inhalte lädt die App nicht. Kein Angebot von ARD, ZDF oder anderen Sendern.

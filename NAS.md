@@ -144,6 +144,7 @@ In der App unter **Einstellungen → Heimnetz & Medienserver** Adresse (z. B. `d
 
 - **Nur im Heimnetz.** Den Port nicht im Router freigeben – von unterwegs über VPN oder Tailscale.
 - **Weitere Freigaben:** einen zweiten Block unter `volumes` ergänzen (wieder links und rechts derselbe Pfad) oder die yml im [Baukasten](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/nas/) neu erzeugen, Projekt neu erstellen. In der App dann unter Einstellungen → Ändern… wählen. Fehlt eine Freigabe, zeigt die App oben den passenden Block zum Kopieren.
+- **Vorhandene Filme in der Bibliothek zeigen:** die Freigabe ebenso unter `volumes` eintragen, gern mit `read_only: true` (die App liest dort nur). Dann in der Oberfläche Einstellungen → Speicherorte & Dateinamen → „Vorhandene Filme“ → „Ordner hinzufügen…“. Nicht nötig, wenn Jellyfin oder Emby verbunden ist.
 - **Hinweis oben in der App „Kein Schreibzugriff“?** Er nennt Benutzer, Gruppen und meist auch gleich die Lösung (z. B. „PGIDS: 101 eintragen“). Sonst in DSM unter Systemsteuerung → Freigegebener Ordner → Berechtigungen deinem Benutzer Schreibrechte geben.
 - **Startet nicht, „bind source path does not exist“:** Ein Pfad in `volumes` stimmt nicht – meist die Groß-/Kleinschreibung.
 - **Update:** Container Manager → Projekt → Aktion → Erstellen. Merkliste und Einstellungen bleiben. Auf Wunsch geht es auch [von selbst](#updates-von-selbst-einspielen-freiwillig).
