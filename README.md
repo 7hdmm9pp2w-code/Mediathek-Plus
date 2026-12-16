@@ -8,7 +8,7 @@
   <tr>
     <td align="center" width="33%"><a href="bilder/sofa.jpg"><img src="bilder/sofa.jpg" alt="Sofa: Startseite mit Film des Tages und Sehenswert"></a><br><sub><b>🛋 Sofa</b><br>entdecken und schauen</sub></td>
     <td align="center" width="33%"><a href="bilder/fernseher.jpg"><img src="bilder/fernseher.jpg" alt="Live-TV auf dem Fernseher mit Senderliste und „Jetzt läuft“"></a><br><sub><b>📺 Fernseher</b><br>Live-TV mit Senderliste</sub></td>
-    <td align="center" width="33%"><a href="bilder/pro.jpg"><img src="bilder/pro.jpg" alt="Pro: „Für dich“ mit Reitern oben und den Details als Schublade neben den Plakaten"></a><br><sub><b>Pro</b><br>suchen, laden, sammeln</sub></td>
+    <td align="center" width="33%"><a href="bilder/pro.jpg"><img src="bilder/pro.jpg" alt="Pro: „Für dich“ mit Vorschlägen für Filme und Serien, daneben die Details als Schublade"></a><br><sub><b>Pro</b><br>suchen, laden, sammeln</sub></td>
   </tr>
 </table>
 
@@ -35,15 +35,16 @@ https://github.com/user-attachments/assets/41bdba22-896c-4b49-95d5-16667be9fd43
 | 🖥&nbsp;**Fernseher** | Läuft im Sofa-Modus auf Fire TV und Android TV als eigene App – bedient mit der Fernbedienung, mit Live-TV, Senderliste und Filmtipps per QR-Code aufs Handy. Andere Fernseher über ihren Browser – [Installation](#auf-dem-fernseher) |
 | 🗄&nbsp;**NAS** | Läuft auch als Docker-Container auf Synology & Co.; die Desktop-App schickt Downloads dorthin, das NAS lädt rund um die Uhr, Einstellungen gelten auf beiden gleich – einrichten mit dem [yml-Baukasten](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/nas/), [Anleitung](NAS.md) |
 
-## Neu in 4.0: hübscher und einfacher
+## Neu seit 4.0
 
-- **Reiter oben:** Für dich, Mediathek, Bibliothek und Merkliste – rechts Downloads, Einstellungen, Sofa-Modus und Hilfe. Unter Windows mit eigenen Fensterknöpfen statt heller Systemleiste.
-- **Nur noch zwei Modi: Sofa und Pro.** Die Einstellungen zeigen allen die vier Bereiche aus dem bisherigen Profi-Modus; was du eingestellt hattest, bleibt.
-- **Alles zum Eingrenzen unter „Filter“:** Sender, Länge, Genre, Jahre, Bewertung und „In den Treffern suchen“ in einem Fenster.
-- **Details als Schublade** neben den Plakaten; die Leertaste öffnet eine große Ansicht, die Pfeiltasten blättern.
-- **Bibliothek mit Zoom** per Mausrad oder Trackpad, „Zufall“ und – mit NAS – auch dessen Downloads.
-- **Live-TV im Sofa:** Kacheln mit Bild der laufenden Sendung und stummer Vorschau; beim Klick fährt das Bild auf Fenstergröße auf.
-- **Fernseher:** neue App 1.1.0 für Fire TV und Android TV – Downloader-Code 2980288, einfach drüber installieren.
+- **Bessere Fassung als in Jellyfin:** Mit Jellyfin oder Emby verbunden, meldet die App, wenn ein Film oder eine Staffel in einer Mediathek schärfer oder mit Originalton läuft.
+- **Deine vorhandenen Filme:** Ordner hinzufügen, und sie stehen mit Plakat in der Bibliothek, auch ohne Medienserver.
+- **Watchlist von Letterboxd:** Einmal einlesen, dann sagt die Merkliste Bescheid, sobald ein Film davon läuft.
+- **Serien für dich:** „Passend zu dir“ schlägt auch Serien vor. 👍 heißt „mehr davon“, und „Dein Profil“ zeigt, woraus die Vorschläge entstehen.
+- **Alles Neue von einem Sender** mit einem Klick: „Neu bei: ARD · ZDF · ARTE · 3sat …“.
+- **Serien mit vielen Staffeln** stehen zugeklappt da, „Staffel laden“ holt die fehlenden Folgen.
+- **Die Merkliste ist sofort da** und prüft dann Zeile für Zeile.
+- **Auf dem NAS** spielen geladene Filme direkt im Browser.
 
 Alle Änderungen aller Versionen: [CHANGELOG.md](CHANGELOG.md) · Downloads: [Releases](../../releases)
 
