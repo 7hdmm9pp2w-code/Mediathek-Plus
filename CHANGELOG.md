@@ -3,6 +3,16 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.7.8
+
+### Neu
+- Scheitert ein Download, während die Warteschlange zu ist, trägt der Download-Pfeil oben rechts ein rotes „!“. Ein Klick öffnet die Warteschlange gleich beim Reiter „Probleme“, dann verschwindet das Zeichen. Bisher wies nichts auf den Fehlschlag hin. Gilt auch für Downloads auf dem NAS.
+- Der Knopf oben rechts heißt jetzt „Über“ statt „Hilfe“, wie das Fenster, das er öffnet. Darin stehen wie bisher die Hilfe, „Problem melden“, „Idee vorschlagen“ sowie Version und Updates.
+
+### Behoben
+- Manche ARD-Filmtipps ließen sich nicht laden, etwa „Innere Emigranten“, „Petra Kelly – Act Now!“ und „Helge Schneider – The Klimperclown“. Die Warteschlange meldete „Unsupported URL“. filmdienst.de verlinkt bei ihnen eine Filmseite der ARD-Mediathek, die yt-dlp nicht kennt. Die App fragt jetzt bei der ARD nach der Videoseite dahinter und lädt von dort. Das gilt auch für geteilte Links, gemerkte Filme und das NAS. Die Tipps zeigen dadurch auch Länge und Sendedatum.
+- „Problem melden“ und „Melden…“ in der Warteschlange: Wer bei GitHub nicht angemeldet war, sah oft nur „Whoops, something went wrong!“. Die Adresse zum Formular war mit dem Protokoll zu lang für GitHubs Umweg über die Anmeldung. Jetzt kommen weniger Protokollzeilen ins Formular, der ganze Bericht liegt weiter in der Zwischenablage.
+
 ## 4.7.7
 
 ### Behoben
