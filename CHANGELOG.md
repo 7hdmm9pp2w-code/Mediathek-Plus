@@ -3,6 +3,11 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.7.7
+
+### Behoben
+- Serien von KiKA und ORF wie „Sherlock Yack“ erscheinen jetzt als Serie mit Staffeln und Folgen. Bisher standen ihre Folgen einzeln wie Filme in der Liste. KiKA nennt die Nummer nur vorn im Titel („42. Wer hat …“), der ORF manchmal gar nicht. Dann übernimmt die App die Nummer von derselben Folge eines anderen Senders in der Trefferliste. Jede Folge steht nur einmal da, die anderen Sender gelten als Wiederholung. Gilt auch für den Fernseher und das Sofa im Browser.
+
 ## 4.7.6
 
 ### Neu
