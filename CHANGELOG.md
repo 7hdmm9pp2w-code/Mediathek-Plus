@@ -3,6 +3,18 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.7.6
+
+### Neu
+- Staffeln und ganze Serien teilen: In der Tabelle steht an jeder Staffel jetzt „Teilen…“. Gibt es mehrere Staffeln, nimmt „Ganze Serie“ alle in einen einzigen Link. Bisher musste man dafür die Folgen einzeln auswählen. Ein Link fasst bis zu 100 Folgen, darüber warnt das Menü.
+- Fernseher: Gibt es einen Film oder eine Serie auch im Original, steht auf der Filmkarte „Ton: Deutsch“. Ein Druck darauf wechselt zum Original und wieder zurück. Die Wahl gilt auch für die nächsten Filme.
+
+### Behoben
+- Fernseher und Sofa im Browser: ZDF-Serien wie „Death in Paradise“ liefen oft auf Englisch, obwohl es die deutsche Fassung gibt. Angefangene Folgen gehen jetzt auf Deutsch an derselben Stelle weiter.
+- Sofa: Im Original liefen Filme und Serien oft in der kleinsten Auflösung, teils nur in 270p. Jetzt kommt auch das Original in der besten Qualität, die der Sender anbietet.
+- Sofa: Was man gerade angefangen hat, steht sofort in „Weiterschauen“. Bisher fehlte es dort bis zum nächsten Mal.
+- Letterboxd-Watchlist: Der Hinweis „Die App sieht gleich nach, was davon läuft“ verschwindet, sobald sie nachgesehen hat. Bisher blieb er stehen. Die Filme stehen jetzt nur mit ihrem Titel da, also „Femme“ statt „Femme - Spielfilm, Großbritannien 2023“.
+
 ## 4.7.5
 
 ### Neu
