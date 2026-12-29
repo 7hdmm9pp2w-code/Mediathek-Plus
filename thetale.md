@@ -1,6 +1,6 @@
 # Das Märchen vom kleinen Extractor
 
-*Die Geschichte von Mediathek Plus, erzählt in 66 Versionen und 45 Tagen*
+*Die Geschichte von Mediathek Plus, erzählt in 79 Versionen und 67 Tagen*
 
 ---
 
@@ -191,3 +191,103 @@ Und wenn sie nicht gestorben sind, dann laden sie noch heute – eine Folge nach
 ---
 
 *Ende des zweiten Buches. Fortsetzung folgt.*
+
+---
+
+# Das dritte Buch: Der Rechenknecht
+
+*Vom 8. bis zum 29. Dezember – 13 Versionen in 22 Tagen*
+
+---
+
+## Alle fünf Punkte
+
+Am **8. Dezember** lag wieder eine Notiz in der Nextcloud. Unter Windows, schrieb ein Tester, komme man vom Sofa nicht mehr herunter: Das Fenster ließ sich dort weder schließen noch minimieren, dazu musste man erst in den Pro-Modus. „Miniserie: The Miniaturist“ kam als einzelner Film an, mit nur der ersten Folge. Und der Hinweis „Neue Version bereit“ wartete so treu auf seinen Klick, dass er die übernächste Version verschlief.
+
+Der Mensch hatte selbst auch etwas bemerkt. Wer mehrere Filme auswählte, konnte sie über das Kontextmenü alle zusammen laden, aber: „Es fehlt die Taste alle zu laden, der Button.“ Der Helfer legte die Liste vor. „Alle fünf Punkte“, sagte der Mensch, und am Nachmittag zog die **4.5.2** hinaus.
+
+Keine vier Stunden später war sie schon wieder alt. Wer im Vollbild vom Sofa aufstand und in den Pro-Modus ging, nahm das Vollbild mit: Das Fenster ließ sich verschieben, blieb aber so groß wie der ganze Bildschirm. Am Abend lernte das Sofa, beim Aufstehen das Licht auszumachen (**4.5.3**).
+
+Drei Tage danach fehlte dem „Film Club“ sein Englisch. Die Seite des Senders sagte „ZDF“, die große Liste sagte „ZDFneo“, und Mediathek Plus hatte die beiden für Fremde gehalten (**4.5.4**).
+
+## Die Frage am Morgen
+
+Am **15. Dezember**, um Viertel vor zehn, stellte der Mensch eine Frage, die keine Fehlermeldung war: „Wir haben so oft Fixes für Dinge, die die Sender anders oder falsch machen, oder?“
+
+Der Helfer zählte nach. Von den letzten 25 Reparaturen hatten zwölf ihren Ursprung bei den Quellen: Mal schrieb jemand einen Titel anders, mal zog eine Seite um. Und jedes Mal mussten alle ein Update holen, nur weil irgendwo ein Wort anders geschrieben war.
+
+„Wie können wir das besser machen?“, fragte der Mensch. „Also entweder so, dass wir weniger Fixes brauchen, oder so, dass die User dafür nicht updaten müssen.“
+
+Bis dahin war jede App selbst über Land gezogen und hatte die Filmtipps von den Seiten abgelesen. Nun geht einer für alle, schreibt die Tipps auf eine gemeinsame Liste, und wenn unterwegs ein Schild verdreht ist, wird es einmal geradegerückt statt überall. Auch die vielen Schreibweisen der Titel, bis dahin über das ganze Haus verstreut, bekamen ein gemeinsames Zimmer. Dabei kam heraus, dass Mediathek Plus jede Zahl am Ende eines Titels überlesen hatte. „Lucia und der Weihnachtsmann 2“ war für die App immer der erste Teil gewesen, und das kurz vor Weihnachten.
+
+Nur eines bat sich der Mensch aus: Ob sich das NAS von selbst aktualisiert, sollen die Leute weiter selbst entscheiden. So steht es in der Anleitung, als Vorschlag. Gut eine Stunde nach der Frage zog **4.6** hinaus.
+
+## Das falsche Original
+
+Wer einmal aufräumt, findet mehr. Gleich nach der 4.6 wurde gesammelt, und um 11:36 Uhr sagte der Mensch nur noch: „go“.
+
+Ein Tester hatte „Die verlorene Ehre der Katharina Blum“ geöffnet, einen durch und durch deutschen Film, und Mediathek Plus hatte dazu stolz ein Original angeboten: auf Französisch. „Das war jetzt schon öfters“, schrieb der Tester. ARTE verrät in ein paar Buchstaben, welche Tonspur das Original ist, man muss sie nur lesen. Bei der ARD war es noch kurioser: Gut 500 Filme galten als zweisprachig, dabei war die zweite Stimme die Hörfassung, die beschreibt, was man nicht sieht.
+
+Dazu kam, was sich in der Ideenliste gestapelt hatte. Die Bibliothek lernte, vorhandene Filme in eigenen Ordnern zu erkennen, ganz ohne Medienserver, und wusste nun, dass „The Name of the Rose“ und „Der Name der Rose“ derselbe Film sind. Die Watchlist von Letterboxd durfte einziehen. „Passend zu dir“ schlug auch Serien vor und zeigte offen, woraus es seine Schlüsse zog. Am Morgen des **16. Dezember** zog **4.7** hinaus.
+
+## Persona auf der Bühne
+
+Noch am selben Nachmittag kam die Antwort. Ein Tester hatte eine Letterboxd-Liste eingelesen, und siehe da: „Persona“ lief bei 3sat! Ein Klick darauf brachte über 2.000 Treffer, denn „persona“ steckt auch in „Personalunion“. Und irgendwo dazwischen stand der gesuchte Film, der gar keiner war, sondern eine Theateraufführung, fast genau so lang wie der von Ingmar Bergman.
+
+Der Mensch sah sich derweil die Merkliste an, die beim Öffnen immer erst suchte und dann zeigte. „Könnte erst darstellen und dabei die Liste grau färben“, lautete der Vorschlag, „und dann das Grau wegnehmen“, Zeile für Zeile, sobald eine Antwort kommt. Genau so wurde es gebaut. Blieb die Frage nach der Nummer. „4.7.5 wäre okay dafür, oder ist das zu feature-reich?“ Es war okay (**4.7.5**).
+
+Am Abend stand der Fernseher auf dem Prüfstand. „Death in Paradise“ sprach dort Englisch, obwohl niemand darum gebeten hatte: 27 von 49 Folgen. Das ZDF schreibt „(Englisch)“ hinter den Titel, und das Sofa am Fernseher kannte nur „(Originalversion)“. Danach war es noch eine einzige, und die gibt es wirklich nur so. „Sieht gut aus auf Fire TV“, sagte der Mensch. Gebaut wurde am Abend, verschickt am nächsten Tag (**4.7.6**).
+
+## Der Zoodetektiv und das rote Zeichen
+
+Der **17. Dezember** hatte gerade erst seine Version bekommen, da meldete der Mensch: „Sherlock Yack vom ORF wird nicht als Serie erkannt.“ Es war der zweite Sherlock in diesem Monat, diesmal ein Yak. KiKA nummeriert seine Fälle vorne im Titel, der ORF manchmal gar nicht. Nun hilft der eine Sender dem anderen beim Zählen (**4.7.7**).
+
+Dann schrieb ein Tester, „Innere Emigranten“ lasse sich nicht laden. Das allein wäre schnell behoben gewesen. Aber die Warteschlange war zu gewesen, und niemand hatte etwas gesagt. Und als der Tester den Fehler melden wollte, antwortete GitHub: „Whoops, something went wrong!“ Der Fehlerbericht war zu lang, um durch die Anmeldetür zu passen. Seither trägt der Download-Pfeil ein rotes Ausrufezeichen, wenn etwas schiefging, und die Berichte fassen sich kürzer.
+
+Alles war verpackt, da räusperte sich der Mensch: „Ich hatte vor einiger Zeit schon gesagt, dass das nicht Hilfe, sondern ‚Über‘ heißen soll.“ Das stimmte. Der Helfer hatte zwei Tage zuvor das Schild im Zimmer ausgetauscht, aber nicht das an der Tür. Also wurde das Paket noch einmal geöffnet, und um 20:28 Uhr zog **4.7.8** hinaus, als dritte Version des Tages.
+
+## Die stille Zeit
+
+Danach wurde es ruhig. Der Helfer hatte nachgemessen, wie oft die gemeinsame Liste wirklich aufgefrischt wurde: Stündlich war bestellt, geliefert wurde etwa zweimal am Tag. Seitdem klopft ein Mac alle vier Stunden an und fragt nach.
+
+Am Abend des **21. Dezember** kam noch ein Gedanke herein, ohne anzuklopfen: „Idee: Mediathek Plus als Jellyfin-Plugin.“ Er wurde aufgeschrieben und zu den anderen gelegt. Dann war Weihnachten, und acht Tage lang schrieb niemand etwas in das große Buch.
+
+## Der Wächter, der auf sich selbst wartete
+
+Am **29. Dezember**, um 14:13 Uhr, war das NAS nicht mehr zu erreichen. „Scheint zu hängen“, schrieb der Mensch.
+
+Es war ein seltsames Hängen. Der stille Kasten im Keller öffnete jedem die Tür und sagte dann kein Wort. Der Helfer stieg hinunter und fand einen einzigen Wächter, der vor einer verschlossenen Kammer stand und wartete, dass sie jemand aufschließt. Den Schlüssel hatte er selbst in der Tasche. Er hatte die Kammer mit den Vorschlägen des Tages abgeschlossen, um in Ruhe nachzusehen, und wollte dann, weil ein Vorschlag schon geladen war, noch einmal hinein.
+
+Seit dem 16. November hatte dieser Fehler im Haus gewohnt. Jetzt schließt der Wächter wieder auf, bevor er das zweite Mal anklopft (**4.7.9**).
+
+## Der Rechenknecht
+
+Die Reparatur war noch nicht aus der Tür, da fragte der Mensch: „Könnte man das Logo entfernen vom NAS auf einem anderen Computer berechnen lassen?“
+
+Denn das Wegwischen der Senderlogos ist harte Arbeit. Bild für Bild muss ein Film dafür neu gemalt werden, und das NAS ist fleißig, aber kein Kraftprotz. Oben am Schreibtisch dagegen stand ein Mac und langweilte sich. „Erst Tempo messen“, sagte der Mensch. Drei Minuten Film brauchten dort siebzehn Sekunden. „Bauen.“
+
+Der Helfer dachte sich zuerst feine Regeln aus, mit Wartefristen von Stunden bis Tagen. Der Mensch strich sie alle und ersetzte sie durch eine: Das NAS soll den Mac nutzen, wenn er da ist, und es sonst selbst machen. „Auch der Rechenknecht sollte einen Film nach dem anderen machen.“ So hatte er seinen Namen. Er fragt alle fünfzehn Sekunden im Keller nach, ob es etwas zu tun gibt, holt den Film, wischt das Logo weg und trägt ihn zurück. Unten wird nachgeprüft, bevor das Alte dem Neuen weicht. Um 15:39 Uhr zog **4.8** hinaus.
+
+Sieben Minuten später: „So richtig deutlich ist nicht, wer gerade rechnet.“ Also bekam jeder Auftrag ein Namensschild. Und dann: „Macht der Mac das optimal?“ Fast. Beim Rechnen war nichts mehr zu holen, aber während der Knecht Filme die Treppe hinauf- und hinuntertrug, stand die Werkbank leer. Jetzt holt er den nächsten schon, während der vorige noch trocknet (**4.8.1**).
+
+## Kenn ich schon
+
+Es war erst vier Uhr. „Dokus werden nicht zuverlässig erkannt“, sagte der Mensch, „zum Beispiel: Petra Kelly.“ Ausgerechnet „Act Now!“. Es wurde sofort gehandelt.
+
+Dazu lag seit Tagen eine Notiz des Testers bereit. „Konklave“ war beim ORF nach zehn Sekunden zu Ende, denn statt des Films war nur der Hinweis angekommen, dass man ihn außerhalb Österreichs nicht sehen darf. Ein kürzeres Konklave hat es nie gegeben. Und der Film des Tages war zu oft derselbe wie neulich. „Mich nervt es auch, ständig wieder die gleichen Filme empfohlen zu bekommen“, sagte der Mensch.
+
+Da bekam Mediathek Plus ein Gedächtnis dafür: Was einmal Film des Tages war, ruht neunzig Tage. Und neben „Nicht interessiert“ gibt es nun ein kleines Auge, das etwas viel Freundlicheres sagt: „Kenn ich schon.“ Der Film geht, die Ähnlichen dürfen bleiben.
+
+Ganz zum Schluss lernte der Rechtsklick noch, nur das Menü zu öffnen und nicht gleich die ganze Schublade. Um 17:48 Uhr zog **4.8.2** hinaus, die vierte Version an einem Nachmittag. So viel Eile hatte es seit dem allerersten Tag nicht oft gegeben.
+
+## Was am Jahresende noch wartet
+
+Die Torwächter von LG schweigen weiter. Die Barrierefreiheit steht noch immer auf der Liste und hat inzwischen zwei gute Einfälle neben sich liegen: die Hörfassung als weitere Tonspur im selben Film und eine deutsche Spur, in der man die Stimmen besser versteht. Unter 5.0 wartet der Assistent, den man einfach fragen kann. Und Jellyfin, der alte Freund, bekommt vielleicht eines Tages selbst ein Stück Sofa.
+
+Neunundsiebzig Versionen in siebenundsechzig Tagen. Die Alten im Dorf haben das Zählen dem Rechenknecht übergeben.
+
+Und wenn sie nicht gestorben sind, dann laden sie noch heute – und einer im Haus wischt dazu die Logos weg.
+
+---
+
+*Ende des dritten Buches. Fortsetzung folgt im neuen Jahr.*
