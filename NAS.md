@@ -81,6 +81,14 @@ Das Senderlogo zu entfernen heißt, den Film neu zu kodieren. Auf einem NAS mit 
 - Ob es klappt, steht im Protokoll des ersten Logo-Auftrags: „Encoder gewählt: … (Grafikeinheit)“. Sonst rechnet die App wie bisher auf dem Prozessor – das Ergebnis ist dasselbe, nur langsamer.
 - Auf Wunsch rechnet das NAS nur nachts (1–6 Uhr): Einstellungen → Dateieigenschaften → „Erst nachts entfernen“.
 
+## Senderlogos auf dem Mac oder PC entfernen lassen
+
+Hat das NAS keine nutzbare Grafikeinheit oder soll es frei bleiben, kann ein verbundener Rechner das Entfernen übernehmen: in der Desktop-App unter Einstellungen → Heimnetz & Medienserver „Senderlogos für das NAS auf diesem Rechner entfernen“ einschalten.
+
+- Der Rechner holt den Film, entfernt das Logo und schickt ihn zurück. Das NAS prüft das Ergebnis und ersetzt erst dann die Datei. Ein Film kommt nach dem anderen dran.
+- Die App muss geöffnet und der Rechner wach sein. Sonst rechnet das NAS selbst.
+- An der yml ändert sich nichts. App und NAS brauchen Version 4.8.0 oder neuer.
+
 ## Per Kommandozeile
 
 Für jedes NAS oder jeden Linux-Server mit Docker. Auf der Synology vorher SSH einschalten (Systemsteuerung → Terminal & SNMP) und sich mit `ssh <benutzer>@<NAS-Adresse>` anmelden.
