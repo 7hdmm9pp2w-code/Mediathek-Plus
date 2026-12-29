@@ -3,6 +3,12 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.7.9
+
+### Behoben
+- NAS: Die App reagierte manchmal gar nicht mehr, weder im Browser noch auf dem Fernseher, und laufende Aufträge blieben stehen. Erst ein Neustart des Containers half. Das konnte passieren, wenn ein Film aus „Für dich“ fertig geladen war und die Vorschläge danach neu angezeigt wurden. Auch am Rechner konnte „Für dich“ dadurch hängen bleiben.
+- „Für dich“ zeigte manchmal eine Liste, obwohl Plakate gewählt waren, und blieb auch beim Umschalten zwischen Plakaten und Tabelle dabei. Das passierte, wenn vorher in der Mediathek unter „Filter“ der Haken „nach Staffeln“ gesetzt war. Er galt danach in allen Reitern, und in „Für dich“ gab es keinen Schalter, um ihn wieder abzustellen. Jetzt gilt „nach Staffeln“ nur in dem Reiter, in dem man es angehakt hat. Mit „‹ Zurück“ kommt der Haken wieder.
+
 ## 4.7.8
 
 ### Neu
