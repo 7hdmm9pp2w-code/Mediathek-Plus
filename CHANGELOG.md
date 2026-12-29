@@ -3,6 +3,23 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.8.2
+
+### Neu
+- „Passend zu dir“: Neuer Knopf 👁 „Kenn ich schon“ an jeder Karte. Der Film oder die Serie wird nicht mehr vorgeschlagen, Ähnliches aber weiterhin. ✕ „Nicht interessiert“ zählt dagegen auch leicht gegen ähnliche Filme. „Dein Profil“ zeigt die Liste, dort lässt sich jeder Eintrag zurücknehmen. Gilt mit NAS auf beiden Geräten, dafür brauchen App und NAS beide diese Version.
+- „Dokus“ im Sofa zeigt mehr und gemischter: Die Reihe nutzt jetzt dieselbe Erkennung wie der Genre-Filter. Bisher standen dort nur Sendungen, deren Thema „Doku“ oder „Dokumentation“ heißt. Kein Sender und keine Reihe füllt sie allein.
+
+### Behoben
+- ORF-Filme, die nur in Österreich laufen, etwa „Konklave“: Statt des Films lud die App den Hinweis des ORF zur Ländersperre, ein Video von 10 Sekunden, und hielt den Film für geladen. Jetzt meldet sie „Ländersperre“ und lädt nichts. Der Hinweis oben nennt das passende Land für das VPN. Wer so ein kurzes Video schon hat: löschen und den Film als „nicht geladen“ markieren.
+- Der Film des Tages wiederholt sich nicht mehr ständig. Die App merkt sich, was schon dran war, und zeigt denselben Film frühestens nach 90 Tagen wieder, solange es andere gibt. Filme mit ✕ oder „Kenn ich schon“ lässt sie aus.
+- Dokus unter den Filmtipps werden zuverlässiger erkannt, etwa „Petra Kelly – Act Now!“. Ob ein Tipp eine Doku ist, übernimmt die App jetzt vom Sender. Das gilt für den Genre-Filter und für den Ordner „Dokus“.
+- Downloads aufs NAS: Kennt dein Rechner einen Film schon als Doku, sagt er es dem NAS. Bisher konnte so ein Film dort bei den Filmen landen. Dafür brauchen App und NAS beide diese Version.
+- Der Genre-Filter findet mehr Dokus: auch wenn erst mitten in der Beschreibung „Die Doku zeigt …“ steht, dazu Reihen wie SRF DOK, mareTV, Heimatflimmern, NDR Story und „Leopard, Seebär & Co.“. Dokudramen zählen nicht mehr allein wegen ihres Namens als Doku.
+- Rechtsklick auf einen Film öffnet nur noch das Menü. Bisher fuhr dabei die Infobox aus, das Plakat rückte zur Seite, und das Menü stand neben dem falschen Film. Der gemeinte Film ist jetzt umrandet, die Infobox öffnet nur der Linksklick.
+- „Meintest du …?“ erscheint nur noch bei echten Tippfehlern. Bisher schlug die App auch bei richtig geschriebenen Wörtern etwas anderes vor, etwa „Stalker“ bei „Staller“.
+- Die Warteschlange hat rechts oben ein ✕ zum Schließen. Downloads laufen dabei weiter.
+- Einstellungen → Heimnetz & Medienserver: „Ändern …“ und „Trennen“ stehen jetzt direkt bei den Angaben zum Medienserver, vor „Bessere Fassungen suchen“.
+
 ## 4.8.1
 
 ### Neu
