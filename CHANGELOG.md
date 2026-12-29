@@ -3,6 +3,12 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.8.0
+
+### Neu
+- Senderlogos für das NAS auf dem Rechner entfernen: Die App am Mac oder PC nimmt dem NAS das aufwendige Rechnen ab. Das NAS lädt wie bisher; steht ein Logo-Auftrag an, holt der Rechner den Film, entfernt das Logo und schickt ihn zurück. Das NAS prüft das Ergebnis, bevor es den Film ersetzt. Die Warteschlange zeigt, welcher Rechner gerade rechnet und wie weit er ist. Ein Film kommt nach dem anderen dran. Ist der Rechner aus oder die App zu, rechnet das NAS selbst. Einschalten: Einstellungen → Heimnetz & Medienserver → „Senderlogos für das NAS auf diesem Rechner entfernen“. App und NAS brauchen beide diese Version.
+- „Über“ sieht beim Öffnen gleich nach, ob es eine neue Version gibt, und zeigt das Ergebnis neben der Versionsnummer. Bisher musste man dort erst auf „Nach Updates suchen“ klicken.
+
 ## 4.7.9
 
 ### Behoben
