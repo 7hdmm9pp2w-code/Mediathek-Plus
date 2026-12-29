@@ -3,6 +3,12 @@
 Was in welcher Version neu dazukam und was behoben wurde – die neueste steht oben.
 Zum Herunterladen: [neueste Version](https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/latest) · [Hilfe](https://7hdmm9pp2w-code.github.io/Mediathek-Plus/hilfe/)
 
+## 4.8.1
+
+### Neu
+- Entfernt dein Rechner die Senderlogos für das NAS, geht es bei mehreren Filmen schneller: Während er einen Film rechnet, holt er schon den nächsten und schickt den vorigen zurück. Gerechnet wird weiter nur einer auf einmal. Dafür brauchen App und NAS beide diese Version.
+- Die Warteschlange zeigt beim Entfernen eines Senderlogos neben „Logo“, wer gerade rechnet: „NAS“ oder der Name deines Rechners.
+
 ## 4.8.0
 
 ### Neu
